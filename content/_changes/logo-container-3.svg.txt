@@ -1,0 +1,13 @@
+Alt: Logo der Fachhochschule Potsdam.
+
+----
+
+Uuid: c4uozpposge7xptz
+
+----
+
+Template: image
+
+----
+
+Lock: Qx5hlawd

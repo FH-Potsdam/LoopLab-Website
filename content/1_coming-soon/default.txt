@@ -1,0 +1,81 @@
+Title: Coming Soon
+
+----
+
+Blocks: [{"content":{"backgroundcolor":"#073b35","sectionlabel":"Coming Soon","headline":"Diese Seite ist gerade noch im Aufbau","description":"Diese Internetseite ist gerade noch im Aufbau. Schaue später nocheinmal vorbei.","togglelink":"false","linklabel":"","link":"","togglebutton":"true","buttonlabel":"Zurück zur Startseite","buttonlink":"page://idwqidrpemeiup6x"},"id":"525f7e00-7f3a-477f-9c66-49cc2f17d060","isHidden":false,"type":"content-centered"}]
+
+----
+
+Headertype: false
+
+----
+
+Headercolor: #073b35
+
+----
+
+Footercolor: #073b35
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: rd1gbmkrryzeuyom

@@ -1,0 +1,17 @@
+Alt: Buch icon
+
+----
+
+Copyright: 
+
+----
+
+Uuid: ga8xvogr0mm3gsfd
+
+----
+
+Template: image
+
+----
+
+Lock: oCMlOsw1

@@ -1,0 +1,17 @@
+Alt: Personen in einem Workshop.
+
+----
+
+Copyright: Ben Böhm – TINCON
+
+----
+
+Uuid: xfs2jnp8yvirsw3c
+
+----
+
+Template: image
+
+----
+
+Lock: oCMlOsw1

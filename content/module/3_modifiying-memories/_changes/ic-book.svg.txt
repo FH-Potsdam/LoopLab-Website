@@ -1,0 +1,17 @@
+Alt: Buch Icon
+
+----
+
+Copyright: 
+
+----
+
+Uuid: dhkx3ajkpsjpjrry
+
+----
+
+Template: image
+
+----
+
+Lock: oCMlOsw1

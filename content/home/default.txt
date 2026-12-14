@@ -1,0 +1,81 @@
+Title: Startseite
+
+----
+
+Blocks: [{"content":{"headline":"Lernen durch *Gestalten*","showprojectbyfhp":"true","description":"Frei zugängliche Lernmodule für einen<br>selbstbestimmten Umgang mit KI.","togglebutton":"true","buttonlabel":"Module entdecken","buttonlink":"page://kpgtxmjaclmddglh","images":["file://7dbmrtajylisr5se","file://ejm9afnakoiy4ngt","file://xzs4hby6tghdrogz","file://uc1uynwcs5p6wshn","file://rmzcsv2s8yhmyaqm","file://nl3ys5b0nql8ssfw"],"speed":3,"pixels":[{"horizontal":"left","vertical":"top","show-mobile":"true","horizontal-mobile":"left","vertical-mobile":"bottom"}],"pixel-left":5,"pixel-right":2,"text":"Entwickle neue Perspektiven auf eine von KI geprägten Welt"},"id":"91a5d61f-5d90-4486-b430-73b86e01b08f","isHidden":false,"type":"stages.hero"},{"content":{"backgroundcolor":"#d3eefb","sectionlabel":"Über das Projekt","headline":"Materialien für einen selbstbestimmten Umgang mit *Künstlicher Intelligenz*","description":"KI ist längst Teil des Alltags von Jugendlichen. looplab unterstützt Lehrkräfte und Schüler\\*innen einen selbstbestimmten Umgang mit KI zu entwickeln. An der Schnittstelle zwischen Technologie, Gesellschaft und Individuum werden durch ko-kreatives Prototyping fachliche und reflexive Kompetenzen gefördert. Das Angebot richtet sich besonders an Lehrkräfte der Sekundarstufe II, die projektbasiertes Lernen mit aktueller digitaler Bildung verbinden möchten. Alle Materialien sind frei zugänglich, gemeinsam mit Schüler*innen und Lehrkräften entwickelt, empirisch erprobt und flexibel im Unterricht einsetzbar.","togglelink":"true","linklabel":"Mehr erfahren","link":"page://wkpcxwoutncm9hyw","pixels":[{"horizontal":"right","vertical":"bottom","show-mobile":"true","horizontal-mobile":"right","vertical-mobile":"bottom"}],"togglebutton":"false","buttonlabel":"Mehr erfahren","buttonlink":""},"id":"5165c7b9-0eb5-4ad6-bfc7-20833728e1bf","isHidden":false,"type":"content-horizontal-card"},{"content":{"sectionlabel":"KI im Unterricht","headline":"Aktuelle Lernmodule","description":"Ob für Projektwochen oder den regulären Unterricht, entdecke unsere aktuellen Lernmodule und setze sie flexibel nach deinem Bedarf ein.","actions":"button","linklabel":"Module entdecken","link":"page://rd1gbmkrryzeuyom","buttonlabel":"Module entdecken","buttonlink":"page://kpgtxmjaclmddglh","featuredmodules":"module/transform-the-norm, module/create-a-companion, module/modifiying-memories","pixels":[{"horizontal":"left","vertical":"top","show-mobile":"false","horizontal-mobile":"","vertical-mobile":""}],"featuredmaterials":"module/wie-chatbots-freundschaften-verandern, module/wie-deep-fakes-unsere-erinnerungen-beeinflussen, module/wie-social-media-filter-unsere-schonheitsideale-pragen","actionlabel":""},"id":"519053d6-51fe-45d0-a561-ac0b6c555bdf","isHidden":false,"type":"modules.slider"},{"content":{"backgroundcolor":"#ffffff","sectionlabel":"Unser Ansatz","headline":"Digitale *Anwendungen* gestalten und reflektieren.","description":"*looplab* verbindet lebensnahe Themen rund um Künstliche Intelligenz mit gestalterischem und handlungsorientiertem Lernen. Folgende Schwerpunkte formen die übergeordneten Leitlinien aller erstellten Bildungsmaterialien.","togglelink":"false","linklabel":"","link":"","togglebutton":"false","buttonlabel":"","buttonlink":"","pixels":[{"horizontal":"right","vertical":"top","show-mobile":"false","horizontal-mobile":"","vertical-mobile":""}]},"id":"4b0029fe-2bfb-42f3-b1bb-6f469d1f96fd","isHidden":false,"type":"content-centered"},{"content":{"usps":[{"title":"Bezug zur Lebenswelt","description":"Wir bauen auf realen Herausforderungen aus dem Alltag der Schüler*innen auf.","link":"","type":"mode-1"},{"title":"Ko-kreatives Gestalten","description":"Wir lernen über gemeinsames Gestalten – aktiv, selbstbestimmt und reflektiert.","link":"","type":"mode-4"},{"title":"Iteratives Arbeiten","description":"Wir binden agile Arbeitsweisen und Feedbackschlaufen in die Lerneinheiten ein.","link":"","type":"mode-3"},{"title":"Kritisches Denken","description":"Schüler*innen sollen befähigt werden, digitale Entwicklungen umfassend und bewusst zu hinterfragen.","link":"","type":"mode-2"}]},"id":"6919fb6d-fd55-415d-a6a0-1e4847fb8c88","isHidden":false,"type":"usp-group"},{"content":{"title":"Neuigkeiten von *looplab* im Blick behalten?","body":"Wir halten dich zu den neuesten Erkenntnissen aus Forschung und Praxis auf dem Laufenden.","disclaimer":"Kein Spam, keine Werbung. Wir melden uns nur bei dir, wenn es wirklich Neuigkeiten zu looplab gibt. Du kannst dich jederzeit (link: https://google.com text: hier abmelden)."},"id":"4e49a01f-e4bc-4b6e-ac10-26906d34fb92","isHidden":true,"type":"newsletter"},{"content":{"backgroundcolor":"#ffffff","sectionlabel":"Kooperationen","headline":"Unsere Praxispartner*innen","description":"Gemeinsam mit Schüler*innen und Lehrkräften entwickeln wir unsere Module weiter.","togglelink":"false","linklabel":"","link":"","togglebutton":"false","buttonlabel":"","buttonlink":"","pixels":[{"horizontal":"right","vertical":"top","show-mobile":"true","horizontal-mobile":"right","vertical-mobile":"top"}]},"id":"0c609c4e-8c7c-4f38-b5ab-1edae5d062f2","isHidden":false,"type":"content-centered"},{"content":{"cards":[{"image":["file://lnyubp2wytfu8nhb"],"title":"Zentral- und Landesbibliothek Berlin","location":"Berlin","link":"https://www.zlb.de/"},{"image":["file://xxipddetznwna0r8"],"title":"Anna-Freud-Schule\u2028","location":"Berlin","link":"https://www.anna-freud-osz.de/"},{"image":["file://zrxuuoo1pz2zokik"],"title":"Voltaireschule","location":"Potsdam","link":"https://www.voltaireschule.de/"},{"image":["file://r0lwwt0n9ambxu95"],"title":"Landesinstitut Brandenburg für Schule und Lehrkräftebildung","location":"Brandenburg","link":"https://libra.brandenburg.de/index/"}],"pixels":[{"horizontal":"left","vertical":"bottom","show-mobile":"false","horizontal-mobile":"","vertical-mobile":""}]},"id":"7da4be89-b429-4368-b033-634c4a961c76","isHidden":false,"type":"slider"},{"content":{"headline":"Stimmen zu looplab und den Lern-Modulen.","testimonials":[{"quote":"Es war total cool, mal mit den Tools zu arbeiten, die man sonst nur auf Social Media sieht. Ich verstehe jetzt die KI-Videos auf Social Media auch besser.","school":"Voltaireschule Potsdam","role":"Schüler*in"},{"quote":"Das Wechselspiel zwischen Gestaltung und Reflexion hat für eine hohe Motivation gesorgt.","school":"Anna-Freud-Schule Berlin","role":"Lehrkraft"},{"quote":"Der Kurs hat mir geholfen, kritisch mit KI umzugehen, aber trotzdem die Vorteile zu kennen.","school":"Voltaireschule Potsdam","role":"Schüler*in"}]},"id":"5f396381-abae-4f58-a27d-8786fa1ae052","isHidden":false,"type":"testimonials"},{"content":{"backgroundcolor":"#ffffff","sectionlabel":"Wissenschaft","headline":"Einblicke in die Forschung","description":"Erfahre, wie Erkenntnisse aus der Bildungs- und Designforschung in die Lernmodule einfließen und ihre Wirksamkeit in der Praxis überprüft wird.","togglelink":"true","linklabel":"Mehr zur Forschung","link":"page://otl7q61nkmyndnir","togglebutton":"false","buttonlabel":"","buttonlink":"","pixels":[{"horizontal":"right","vertical":"top","show-mobile":"false","horizontal-mobile":"","vertical-mobile":""}]},"id":"391dd620-f301-47d4-b7a0-fa3dd7f1d022","isHidden":false,"type":"content-centered"},{"content":{"backgroundcolor":"#ffffff","featuredresearch":["page://11hfnfvxenhlcopa","page://f6ctxvbcilts6lpz"],"pixels":[{"horizontal":"left","vertical":"top","show-mobile":"false","horizontal-mobile":"","vertical-mobile":""}]},"id":"bc769ee5-829c-4482-b9ae-c169248cd9e6","isHidden":false,"type":"research.research-teaser"},{"content":[],"id":"0f066050-09ac-40da-9a79-31590880ec70","isHidden":false,"type":"about"}]
+
+----
+
+Headertype: false
+
+----
+
+Headercolor: #073b35
+
+----
+
+Footercolor: #ffffff
+
+----
+
+Metatitle: Lernen durch Gestalten
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: Frei zugängliche&nbsp;Lernmaterialien für einen selbstbestimmten Umgang mit KI. Jetzt kostenlos entdecken!
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: true
+
+----
+
+Robotsfollow: true
+
+----
+
+Robotsarchive: true
+
+----
+
+Robotsimageindex: true
+
+----
+
+Robotssnippet: true
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: idwqidrpemeiup6x

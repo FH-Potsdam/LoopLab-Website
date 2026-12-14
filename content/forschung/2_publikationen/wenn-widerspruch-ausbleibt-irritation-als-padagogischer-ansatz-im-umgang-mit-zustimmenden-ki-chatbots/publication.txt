@@ -1,0 +1,83 @@
+Title: Wenn Widerspruch ausbleibt: Irritation als pädagogischer Ansatz im Umgang mit zustimmenden KI-Chatbots
+
+----
+
+People:
+
+- Sinah Gürtler
+- 'Markus Kreutzer '
+- 'Camilla Rackelmann '
+- Antonia Schäfer
+- 'Judith Ackermann '
+
+----
+
+Date: 2026-10-15
+
+----
+
+Url: https://doi.org/10.21240/merz/2026.5.20
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: f6ctxvbcilts6lpz

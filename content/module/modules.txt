@@ -1,0 +1,85 @@
+Title: Module
+
+----
+
+Topics: 
+
+----
+
+Blocks: [{"content":{"backgroundcolor":"#073b35","linklabel":"Zurück zur Übersicht","link":"page://idwqidrpemeiup6x","headline":"Frei zugängliche *Lernmodule*","description":"Alle Bildungsinhalte von *looplab* sind kostenfrei verfügbar und beruhen auf aktuellen Forschungsergebnissen der Fachhochschule Potsdam.","pixels":[]},"id":"e24d67e3-57ed-42ab-8e22-825b62d936ce","isHidden":false,"type":"stages.stage-default"},{"content":{"sectionlabel":"Ablauf der Module","headline":"Lernen als iterativer Gestaltungs- und Reflexionsprozess","steps":[{"color":"hsl(28 32% 88%)","illustration":["file://pjw7ldpova0wuzdv"],"caption":"","title":"Ablauf der Phasen","description":"Alle Module folgen einem ähnlichen Ablauf: von einem thematischen und lebensnahen Zugang *(Einbettung)* über ko-kreatives Gestalten *(Prototyping)* hin zum aktiven Reflektieren *(Reflexion)* und schließlich zu neuen Handlungsoptionen *(Transformation)*. Jede Phase ist konsequent lebensweltlich verankert. In allen Modulen ist durch die Phase der Transformation mindestens eine zusätzliche Arbeitsschleife zur Reflexion konkreter Handlungsoptionen auf Basis des Erarbeiteten eingeplant."},{"color":"hsl(173 88% 34%)","illustration":["file://4wig0aygczr6wjnb"],"caption":"","title":"Einbettung","description":"Die Phase der *Einbettung* stellt einen Lebensweltbezug her, indem sie die Themenstellung mit den alltäglichen Erfahrungen der Jugendlichen verknüpft und dadurch Identifikation, Beteiligung und persönliche Relevanz fördert."},{"color":"hsl(200 69% 50%)","illustration":["file://b4mqk2tladohifyz"],"caption":"","title":"Prototyping","description":"In der Phase des *Prototypings*, die auf der ersten Phase der Einbettung aufbaut, entwickeln die Jugendlichen in Gruppenarbeit erste Entwürfe und überführen diese in konkrete Prototypen."},{"color":"hsl(19 96% 56%)","illustration":["file://2bcmk9rustayhhmi"],"caption":"","title":"Reflexion","description":"In der Phase der *Reflexion* werden die entstandenen Prototypen auf ihre zugrunde liegenden Annahmen untersucht, sowie deren Auswirkungen auf individuelle Selbstwahrnehmung und gesellschaftliche Vorstellungen diskutiert."},{"color":"hsl(161 79% 35%)","illustration":["file://nkyy5vv6vnxtv5q0"],"caption":"","title":"Transformation","description":"In der abschließenden Phase der *Transformation* werden die gewonnenen Erkenntnisse in neue Handlungs- und Gestaltungsmöglichkeiten überführt, durch die bestehende Annahmen hinterfragt und Perspektiven- und Interpretationsvielfalt gefördert wird."}]},"id":"72b059ae-5475-404f-99f0-431969d74e4b","isHidden":false,"type":"design-reflection-process"},{"content":{"backgroundcolor":"#d3eefb","sectionlabel":"Themenfokus","headline":"Lebensweltnahe Themen","description":"Die Module von *looplab* widmen sich dem Thema KI in den Feldern Gesellschaft & Realität, Soziale Beziehungen, Wirtschaft sowie Demokratie. Inhalte aus den Bereichen Ethik und Umwelt werden übergreifend berücksichtigt. Die Module sind projektbasiert und fächerübergreifend angelegt. Sie können flexibel an die eigenen Bedarfe angepasst werden.","togglelink":"false","linklabel":"","link":"","togglebutton":"false","buttonlabel":"","buttonlink":"","pixels":[]},"id":"3744f788-86da-4fa2-a15b-c026a58950b4","isHidden":false,"type":"content-centered"},{"content":{"backgroundcolor":"#d3eefb","pixels":[]},"id":"5022b577-1d17-4995-aa60-33675f06c297","isHidden":false,"type":"modules.quick-filter"},{"content":{"backgroundcolor":"#d3eefb"},"id":"01f10fbe-49cc-4c6c-81f7-84b7318c509d","isHidden":false,"type":"modules.list"},{"content":{"backgroundcolor":"#073b35","sectionlabel":"","headline":"Einblicke in die Module","description":"Wie sieht die Arbeit mit den Materialien im Unterricht aus? Die folgenden Eindrücke zeigen Beispiele aus den Lernphasen der Schüler*innen und ausgewählte Ergebnisse aus den Modulen.","images":[{"image":["file://lq1n66qwb7smuonb"],"caption":"Reflexion, inwiefern Schönheitsideale von KI-Systemen verstärkt werden"},{"image":["file://3jkk70b1mjbyabo2"],"caption":"Material zur Gestaltung physischer Prototypen"},{"image":["file://llnoiwoq1uvjfxdo"],"caption":"Entwicklung eigener digitaler Prototypen"},{"image":["file://tewugr3yagbypwaw"],"caption":"Erste Skizze eines Social-Media-Filters"}],"pixels":[]},"id":"b5b966d4-22d3-40d1-97d7-b35499f2cf16","isHidden":false,"type":"content.image-slider"},{"content":{"backgroundcolor":"#ffffff","sectionlabel":"Wissenschaft","headline":"Neueste Einblicke in die Forschung","description":"Erfahre, wie looplab die entwickelten Module wissenschaftlich begleitet und welche Erkenntnisse aus Bildungs- und Designforschung in die Praxis einfließen.","togglelink":"true","linklabel":"Mehr zur Forschung","link":"page://otl7q61nkmyndnir","togglebutton":"false","buttonlabel":"","buttonlink":"","pixels":[]},"id":"6d711cf4-3bbc-41e5-9459-57435359a1ae","isHidden":false,"type":"content-centered"},{"content":{"backgroundcolor":"#ffffff","featuredresearch":["page://f6ctxvbcilts6lpz","page://11hfnfvxenhlcopa"],"pixels":[]},"id":"aa1bc323-e562-4bec-b401-c259a05cf0d9","isHidden":false,"type":"research.research-teaser"},{"content":[],"id":"445c2659-554d-48fa-96a8-258fefb679a8","isHidden":false,"type":"about"}]
+
+----
+
+Headertype: false
+
+----
+
+Headercolor: #073b35
+
+----
+
+Footercolor: #ffffff
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: kpgtxmjaclmddglh

@@ -5,12 +5,13 @@ Title: looplab
 Headeritems:
 
 - page://idwqidrpemeiup6x
-- page://zuyqffzj8evvfrge
-- page://7kki1lt3ylrlnrbc
+- page://kpgtxmjaclmddglh
+- page://otl7q61nkmyndnir
+- page://wkpcxwoutncm9hyw
 
 ----
 
-About-image: - file://nlqqtvmfagx48elw
+About-image: - file://fo9a9wxdvico0pkz
 
 ----
 
@@ -22,7 +23,7 @@ About-headline: Über das Projekt
 
 ----
 
-About-description: *looplab* ist ein Produkt des MyAppMyData-Forschungsprojekts der Fachhochschule Potsdam. Das BMBFSFJ-geförderte Projekt entwickelt und erprobt neue Vermittlungskonzepte für Jugendliche, mit denen Digitalkompetenzen gestärkt werden. Die lebensweltnahe Beschäftigung im Sinne der eigenständigen Konzeption, spielerischen Entwicklung (Prototyping) und Gestaltung von Interfaces unterstützt die digitale Kompetenzentwicklung. Die didaktische und methodische Forschung wird multiperspektivisch unter Einbezug von Lehrkräften und Schüler*innen anwendungsnah durchgeführt, um die nachhaltige Verankerung in die bestehenden Rahmenlehrpläne sicherzustellen.
+About-description: *looplab* ist ein Projekt des MyAppMyData-Forschungsvorhabens der Fachhochschule Potsdam. Das BMBFSFJ-geförderte Projekt entwickelt und erprobt neue Vermittlungskonzepte für Jugendliche, mit denen Digitalkompetenzen gestärkt werden. Die lebensweltnahe Beschäftigung im Sinne der eigenständigen Konzeption, spielerischen Entwicklung (Prototyping) und Gestaltung von Interfaces unterstützt die digitale Kompetenzentwicklung. Die didaktische und methodische Forschung wird multiperspektivisch unter Einbezug von Lehrkräften und Schüler*innen anwendungsnah durchgeführt, um die nachhaltige Verankerung in die bestehenden Rahmenlehrpläne sicherzustellen.
 
 ----
 
@@ -30,15 +31,15 @@ About-buttonlabel: Mehr erfahren
 
 ----
 
-About-buttonlink: page://idwqidrpemeiup6x
+About-buttonlink: page://wkpcxwoutncm9hyw
 
 ----
 
-Headline: Lernen durch Gestalten.
+Headline: Lernen durch Gestalten
 
 ----
 
-Body: looplab ist ein Angebot der Fachhochschule Potsdam. Wir entwickeln und erproben Lernmodule, um Jugendlichen einen selbstbestimmten Umgang mit KI zu ermöglichen. Entstandene Materialien werden  frei zugänglich zur Verfügung gestellt.
+Body: looplab ist ein Angebot der Fachhochschule Potsdam. Wir entwickeln und erproben Lernmodule, um Jugendlichen einen selbstbestimmten Umgang mit KI zu ermöglichen. Entstandene Materialien werden frei zugänglich zur Verfügung gestellt.
 
 ----
 
@@ -49,13 +50,13 @@ Navigation:
   link: page://idwqidrpemeiup6x
 - 
   label: Module
-  link: page://mhfrpx68a6pu29aa
+  link: page://kpgtxmjaclmddglh
 - 
   label: Forschung
-  link: page://mhfrpx68a6pu29aa
+  link: page://otl7q61nkmyndnir
 - 
   label: Über Uns
-  link: page://mhfrpx68a6pu29aa
+  link: page://wkpcxwoutncm9hyw
 
 ----
 
@@ -63,10 +64,13 @@ Kontakt:
 
 - 
   label: Impressum
-  link: page://idwqidrpemeiup6x
+  link: https://www.fh-potsdam.de/impressum
 - 
   label: Datenschutz
-  link: page://mhfrpx68a6pu29aa
+  link: https://www.fh-potsdam.de/datenschutz
+- 
+  label: Email
+  link: mailto:looplab@fh-potsdam.de
 
 ----
 
@@ -74,7 +78,7 @@ Newsletter: Wir halten dich zu den neuesten Erkenntnissen aus Forschung und Prax
 
 ----
 
-Funding: - file://enbqt51pvcqq2n3v
+Funding: - file://aul9q5dajqy0jxbz
 
 ----
 
@@ -82,20 +86,20 @@ Logos:
 
 - 
   logo:
-    - file://giakcbesiqdigwsc
+    - file://faszncskcfvial7u
   link: page://idwqidrpemeiup6x
 - 
   logo:
-    - file://dlznquz8sqjctjbt
+    - file://zn8qe1w0n5ukvi4y
   link: https://idl.fh-potsdam.de/
 - 
   logo:
-    - file://x5lhekzce9iwjrbj
+    - file://il4haxgndywx31ri
   link: >
     https://www.fh-potsdam.de/forschung-transfer/projekte/dpi-lab
 - 
   logo:
-    - file://itr18af6moyicriu
+    - file://c4uozpposge7xptz
   link: https://www.fh-potsdam.de
 
 ----
@@ -104,7 +108,7 @@ Credits: *looplab* ist ein Projekt des (link: https://idl.fh-potsdam.de/ text: I
 
 ----
 
-Metatemplate: 
+Metatemplate: Lernen durch Gestalten.
 
 ----
 
@@ -140,7 +144,7 @@ Robotsfollow:
 
 ----
 
-Robotsarchive: 
+Robotsarchive: true
 
 ----
 
@@ -153,26 +157,6 @@ Robotssnippet:
 ----
 
 Socialmediaaccounts: 
-
-----
-
-Image: 
-
-----
-
-Sectionlabel: Was wir tun
-
-----
-
-Description: *looplab* ist ein Produkt des MyAppMyData-Forschungsprojekts der Fachhochschule Potsdam. Das BMBFSFJ-geförderte Projekt entwickelt und erprobt neue Vermittlungskonzepte für Jugendliche, mit denen Digitalkompetenzen gestärkt werden. Die lebensweltnahe Beschäftigung im Sinne der eigenständigen Konzeption, spielerischen Entwicklung (Prototyping) und Gestaltung von Interfaces unterstützt die digitale Kompetenzentwicklung. Die didaktische und methodische Forschung wird multiperspektivisch unter Einbezug von Lehrkräften und Schüler*innen anwendungsnah durchgeführt, um die nachhaltige Verankerung in die bestehenden Rahmenlehrpläne sicherzustellen.
-
-----
-
-Buttonlabel: Mehr erfahren
-
-----
-
-Buttonlink: page://diz64i9zpwhkrndx
 
 ----
 

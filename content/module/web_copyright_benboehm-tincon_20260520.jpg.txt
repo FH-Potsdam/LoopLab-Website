@@ -1,0 +1,17 @@
+Alt: Personen in einem Workshop.
+
+----
+
+Copyright: 
+
+----
+
+Uuid: xfs2jnp8yvirsw3c
+
+----
+
+Template: image
+
+----
+
+Alt-decorative: 

@@ -1,0 +1,85 @@
+Title: Publikationen
+
+----
+
+Backgroundcolor: #073b35
+
+----
+
+Linklabel: Zurück zu Forschung
+
+----
+
+Link: page://otl7q61nkmyndnir
+
+----
+
+Headline: Publikationen
+
+----
+
+Description: Übersicht aller Veröffentlichungen.
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: mq7zwrgolszf2hjp

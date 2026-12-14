@@ -1,0 +1,108 @@
+Title: Wie Deep Fakes unsere Erinnerungen beeinflussen.
+
+----
+
+Tag: Modify Memories
+
+----
+
+Topics: 
+
+----
+
+Duration: 6 x 45 min
+
+----
+
+Headline: Wie Deep Fakes unsere Erinnerungen beeinflussen.
+
+----
+
+Description: In diesem Modul erkunden Schüler*innen, wie KI-generierte DeepFakes persönliche sowie gesamtgesellschaftliche Erinnerungen beeinflussen können.
+
+----
+
+Showanchor: true
+
+----
+
+Anchorlabel: Ablauf ansehen
+
+----
+
+Anchor: 28fbcf2f-e562-40cc-a8a6-0716c4b32fbd
+
+----
+
+Titleimage:
+
+- file://rnfxrjmspuqgcsny
+- file://wtkp2rxw4sptu4tt
+
+----
+
+Blocks: [{"content":{"backgroundcolor":"#d3eefb","headline":"Entwerfe eigene Erinnerungsfilme – vom analogen Storyboard zum KI-generierten Video","fact":[{"title":"Lernziel","illustration":["file://juebmehzoihk53zu"],"description":"Der Kurs stärkt reflexive KI-Kompetenzen und fördert Problemlösen, kritisches Denken, Kreativität und Zusammenarbeit durch ko-kreatives Gestalten."},{"title":"Fächer","illustration":["file://dhkx3ajkpsjpjrry"],"description":"Fachübergreifend, besonders geeignet in den Fächern Kunst, Politik, Ethik, Philosophie, Informatik."},{"title":"Voraussetzungen","illustration":["file://blzzh2mpr56ug8ng"],"description":"Beamer oder Smartboard, internetfähige Geräte."}]},"id":"baa573f8-9482-4034-a697-c2e29a6061b1","isHidden":false,"type":"content-facts"},{"content":{"backgroundcolor":"#f5f1ec","sectionlabel":"Modulaufbau","headline":"Schritt für Schritt","description":"Vier Phasen führen die Schüler*innen durch das Modul.","togglelink":"false","linklabel":"","link":"","togglebutton":"false","buttonlabel":"Material-Download bald möglich","buttonlink":"file://agyiaovqaefeklri","pixels":[]},"id":"2fca548e-b88d-4054-92f5-a95a56af9923","isHidden":false,"type":"content-centered"},{"content":{"items":[{"title":"Individueller Zugang zum Thema Erinnerung","phase":"Einbettung","lessonlength":"1 x 45","description":"Der Einstieg in das Modul erfolgt über ein Einschulungsfoto, das die Schüler*innen jeweils von zuhause mitgebracht haben. Dieses Foto dient als lebensweltlicher Ankerpunkt für die weitere Auseinandersetzung mit dem Thema. In Kleingruppen analysieren die Schüler*innen, was auf den Fotos zu sehen ist und welche Erinnerungen mit den jeweiligen Fotos verbunden werden.","material":[],"images":["file://jh1r98zcuqdv7n8o"]},{"title":"KI-Erinnerungs-Video gestalten","phase":"Prototyping","lessonlength":"3 x 45","description":"Die erste Prototyping-Phase beginnt mit einem Input zu Deepfakes. Anschließend entwickeln die Schüler*innen ein Storyboard für ein kurzes Social-Media-Video zu ihrer eigenen Einschulung. Dabei können sie ihre persönlichen Erinnerungen bewusst überspitzen, verfremden oder durch fiktive Elemente ergänzen. In der zweiten Prototypingphase lernen die Schüler*innen wie zielgerichtete Prompts für generative Videosysteme formuliert werden. Anschließend übertragen sie ihre analogen Storyboards durch den entsprechenden Prompt in KI-generierte Videos.","material":[],"images":["file://jh1r98zcuqdv7n8o"]},{"title":"Wer verändert die Erinnerungen?","phase":"Reflexion","lessonlength":"1 x 45","description":"Nach einem kurzen Input zu maschinellem Lernen und generativer KI-Bilderstellung (Diffusionsmodellen) analysieren die Schüler*innen in der Reflexionsphase, welche Details in ihren entwickelten Videos verändert wurden. Dabei differenzieren sie zwischen den Änderungen, die sie selbst eingebracht haben, und jenen, die durch die KI ergänzt oder verstärkt wurden. Darauf aufbauend erarbeiten sie, für welche Zwecke KI-generierte Videos sinnvoll sein können und für welche nicht.","material":[],"images":["file://jh1r98zcuqdv7n8o"]},{"title":"Die Zukunft des Erinnerns gestalten","phase":"Transformation","lessonlength":"1 x 45","description":"In der Transformationsphase setzen sich die Schüler*innen mit einem spekulativen Szenario auseinander, in dem KI-generierte Abbilder ihrer selbst über den eigenen Tod hinaus existieren. Sie gestalten „persönliche Erinnerungsvollmachten“, in denen sie Wünsche, Grenzen und Bedingungen für ihre digitale Repräsentation formulieren. Dabei reflektieren sie das Spannungsverhältnis zwischen individueller Selbstbestimmung und gesellschaftlicher Verantwortung und entwickeln eigene Handlungsstrategien für eine Zukunft, in der persönliche und kollektive Erinnerungen zunehmend durch KI gestaltet werden können.","material":[],"images":["file://jh1r98zcuqdv7n8o"]}]},"id":"28fbcf2f-e562-40cc-a8a6-0716c4b32fbd","isHidden":false,"type":"accordion"},{"content":{"backgroundcolor":"#073b35","sectionlabel":"","headline":"Einblicke in das Modul","description":"Wie sieht die Arbeit mit den Materialien im Unterricht aus? Die folgenden Eindrücke zeigen Beispiele aus den Lernphasen der Schüler*innen und ausgewählte Ergebnisse aus dem Modul.","images":[{"image":["file://hr0b06cq7dm8ugja"],"caption":"Das Konzept zum KI-Video als Storyboard"},{"image":["file://wtkp2rxw4sptu4tt"],"caption":"Ausschnitt aus einem KI-generierten Video von Schüler*innen"},{"image":["file://anzfyxi6ijne3nmf"],"caption":"Ausarbeitung der Idee zum Film"}],"pixels":[]},"id":"76983b04-7782-459f-8200-cfa9c38a57a4","isHidden":false,"type":"content.image-slider"},{"content":{"sectionlabel":"Andere Module","headline":"Weitere Themen für den Unterricht","description":"Ob für Projektwochen oder den regulären Unterricht, entdecke die aktuellen Lernmodule von looplab und setze sie flexibel nach deinem Bedarf ein.","actions":"button","linklabel":"","link":"","buttonlabel":"Module entdecken","buttonlink":"page://kpgtxmjaclmddglh","featuredmodules":"module/create-a-companion, module/transform-the-norm","pixels":[]},"id":"79cc0cf8-0285-43c9-bb66-33b1def31908","isHidden":false,"type":"modules.slider"},{"content":{"backgroundcolor":"#ffffff","sectionlabel":"Wissenschaft","headline":"Neueste Einblicke in die Forschung","description":"Erfahre, wie looplab die entwickelten Module wissenschaftlich begleitet und welche Erkenntnisse aus Bildungs- und Designforschung in die Praxis einfließen.","togglelink":"false","linklabel":"","link":"","togglebutton":"false","buttonlabel":"","buttonlink":"","pixels":[{"horizontal":"left","vertical":"top","show-mobile":"false","horizontal-mobile":"","vertical-mobile":""}]},"id":"7450e2d1-a4c4-44e3-94d1-0c76ca1891c3","isHidden":false,"type":"content-centered"},{"content":{"backgroundcolor":"#ffffff","featuredresearch":["page://11hfnfvxenhlcopa","page://f6ctxvbcilts6lpz"],"pixels":[]},"id":"ff53e380-05bc-42f7-88cb-c2cf7a7f62a6","isHidden":false,"type":"research.research-teaser"},{"content":[],"id":"bc24a0a9-0c73-4dde-bb15-3a2fd2bd3722","isHidden":false,"type":"about"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: xeuepwdkci1udc6m

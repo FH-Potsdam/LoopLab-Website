@@ -1,8 +1,12 @@
-Alt: Looplab logo
+Alt: looplab logo.
 
 ----
 
-Uuid: giakcbesiqdigwsc
+Copyright: 
+
+----
+
+Uuid: faszncskcfvial7u
 
 ----
 

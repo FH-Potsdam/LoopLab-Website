@@ -1,0 +1,17 @@
+Alt: Personen prompten ein KI-genereiertes Bild an einem Tablet
+
+----
+
+Copyright: 
+
+----
+
+Uuid: 3yyreqwcnwzejnjc
+
+----
+
+Template: image
+
+----
+
+Lock: oCMlOsw1

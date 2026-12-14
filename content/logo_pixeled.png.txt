@@ -1,0 +1,5 @@
+Uuid: aul9q5dajqy0jxbz
+
+----
+
+Template: images

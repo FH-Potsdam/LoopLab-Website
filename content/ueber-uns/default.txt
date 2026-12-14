@@ -1,0 +1,81 @@
+Title: Über uns
+
+----
+
+Blocks: [{"content":{"backgroundcolor":"#d3eefb","linklabel":"Zurück zur Startseite","link":"page://idwqidrpemeiup6x","headline":"*looplab* ist ein Angebot der Fachhochschule Potsdam","description":"*looplab* ist im Forschungsprojekt MyAppMyData entstanden. Im Rahmen des Projekts werden neue Vermittlungskonzepte für Jugendliche im Alter von 16 bis 19 Jahren entwickelt und erprobt, mit denen Digitalkompetenzen gestärkt werden. Die daraus entstehenden Module und Materialien stehen kostenfrei zur Verfügung. Ergänzt wird das umfassende Material durch Anleitungen zur selbstständigen Durchführung z. B. für Lehrkräfte oder Coaches aus dem Bildungssektor.","pixels":[]},"id":"d878e379-7efe-4453-b196-304d12d17f3b","isHidden":false,"type":"stages.stage-default"},{"content":{"backgroundcolor":"#d3eefb","image":["file://ttfmq65tg37xbs3c","file://e1t3am88xhsbjmnz","file://lzucduowgupy4q3v"]},"id":"44a8e662-5ad8-426e-8485-ddac2a624bbd","isHidden":false,"type":"content-image-banner"},{"content":{"fact":[{"title":"Generative KI als Schwerpunkt","icon":["file://bgd3f3zmferbfcg4"],"description":"looplab fokussiert sich auf Bildungsmaterialien rund um die komplexe Verwobenheit von künstlicher Intelligenz mit gesellschaftlichen Prozessen. Durch die rasanten Entwicklungen von KI-Anwendungen und den weitreichenden Einfluss auf den Alltag eines jeden Einzelnen möchte looplab einen entscheidenden Beitrag zur Bildung in diesem Feld leisten."},{"title":"Die Lücke in der KI-Bildung","icon":["file://hsypxzt8d6e3jijs"],"description":"Die Grundannahme von looplab ist, dass viele Debatten über KI und daraus abgeleitete Bildungsmaterialien stark analytisch und technikorientiert sind, während der gestalterische und selbstwirksame Zugang oft fehlt oder unzureichend behandelt wird. Besonders wichtig ist es uns, Jugendliche als aktive und selbstbestimmte Gestalter*innen zu unterstützen. Dabei wird auch die Reflexionsfähigkeit gegenüber den komplexen Auswirkungen von KI-Anwendungen auf Individuum und Gesellschaft gefördert."}]},"id":"2a2a0392-e5bd-4663-bf1f-bef5a46d0386","isHidden":false,"type":"content-columns-icons"},{"content":{"backgroundcolor":"#f5f1ec","sectionlabel":"Unser Ansatz","headline":"KI-Themen zum Anfassen und Mitdenken","description":"*looplab* verbindet thematische Impulse rund um KI mit dem Smartphone, als das zentrale Leitmedium Jugendlicher. Für sie ist es das wichtigste Interface zu digitalen Services und Informationen in allen Lebensbereichen und wird oft ohne tieferes Verständnis genutzt. Der KI-Kompetenzerwerb wird durch die eigenständige Konzeption, spielerischen Entwicklung (Prototyping) und Gestaltung von eigenen digitalen Umgebungen unterstützt. KI-Phänomene und dessen Auswirkungen auf die Gesellschaft werden somit nicht primär erklärend erschlossen, sondern durch analoge und digitale Design-Prozesse erfahrbar gemacht. Die gestalterischen Phasen werden durch strukturierte Diskussionsformate ergänzt, in denen Beobachtungen aus Design-Prozessen (Prototyping) kollektiv reflektiert und eingeordnet werden. So möchte *looplab* kritisches Denken sowie einen kreativen und praktischen Umgang mit digitalen Anwendungen rund um KI fördern.","togglelink":"false","linklabel":"","link":"","togglebutton":"false","buttonlabel":"","buttonlink":""},"id":"9d4b046b-97ad-4d8f-81cf-0cd12f87d431","isHidden":false,"type":"content-two-columns"},{"content":{"usps":[{"title":"Bezug zur Lebenswelt","description":"Wir bauen auf realen Herausforderungen aus dem Alltag der Schüler*innen auf.","link":"","type":"mode-1"},{"title":"Ko-kreatives Gestalten","description":"Wir lernen über gemeinsames Gestalten – aktiv, selbstbestimmt und reflektiert.","link":"","type":"mode-4"},{"title":"Iteratives Arbeiten","description":"Wir geben uns nicht mit der ersten Lösung zufrieden und drehen gerne eine extra Schleife.","link":"","type":"mode-3"},{"title":"Kritisches \u2028Denken","description":"Wir ermutigen Schüler*innen digitale Entwicklungen umfassend und bewusst zu hinterfragen.","link":"","type":"mode-2"}]},"id":"14557419-c9f7-4330-bf47-b840a8e8f563","isHidden":false,"type":"usp-group"},{"content":{"sectionlabel":"Unsere Forschung","headline":"Wissenschaftliche Arbeit mit Transfer in die Praxis","description":"Wir erforschen, wie gestaltungsorientierte Ansätze und der Bezug zur eigenen digitalen Lebenswelt dazu beitragen können, die kritische KI-Kompetenz von Jugendlichen zu stärken. Daraus leiten wir konkrete, frei zugängliche Bildungsmaterialien ab und werten deren Einsatz empirisch aus. Die didaktische und methodische Forschung zum Bildungsmaterial wird multiperspektivisch und anwendungsnah unter Einbezug von Lehrkräften und Schüler*innen durchgeführt, um die nachhaltige Verankerung in den bestehenden Rahmenlehrplänen sicherzustellen.","featuredresearch":["page://f6ctxvbcilts6lpz","page://11hfnfvxenhlcopa"],"pixels":[]},"id":"400c7fa8-bcce-44b0-98b7-4925321d0671","isHidden":false,"type":"research.publication-highlight"},{"content":{"sectionlabel":"Wer wir sind","headline":"Das Team von looplab","text":"Wir sind ein interdisziplinäres Team aus Designer*innen und Bildungswissenschaftler*innen. Ansässig ist das Team am Interaction Design Lab und dem Digital Participation and Inclusion Lab an der FH Potsdam.","team":[{"name":"Prof. Dr. Judith Ackermann","role":"Professorin für Digitale Medien und Performance in der Sozialen Arbeit","email":"judith.ackermann@fh-potsdam.de","image":["file://rnhnje2yubq0wggx"],"description":"Dr. Judith Ackermann (she/her) ist Professorin für Digitale Medien und Performance in der Sozialen Arbeit und Leiterin des Digital Participation and Inclusion Labs (dpi-lab). Ihre aktuellen Forschungsprojekte befassen sich mit KI als Thema in der Bildung, Perspektiven von KiTa-Kindern auf digitale Medien sowie XR in der Elternberatung."},{"name":"Sinah Gürtler","role":"Wissenschaftliche Mitarbeiterin","email":"sinah.guertler@fh-potsdam.de","image":["file://oldaurbaxm1t6sdk"],"description":"Sinah (she/her) ist Bildungswissenschaftlerin. Nach ihrem Bachelorstudium in Wirtschaftsmathematik sowie dem Masterstudium in Mathematik und Informatik auf Lehramt entwickelte und erforschte sie Lehrinterventionen.\nSeit 2025 arbeitet sie als wissenschaftliche Mitarbeiterin an der Fachhochschule Potsdam im Projekt MyAppMyData. Dort untersucht sie, wie Designmethoden im Unterricht eingesetzt werden können, um die KI-Kompetenzen von Schüler*innen zu fördern und sie zu einem mündigen sowie reflektierten Umgang mit KI-Technologien zu befähigen."},{"name":"Prof. Dr. Frank Heidmann","role":"Professor für Design of Software Interfaces","email":"frank.heidmann@fh-potsdam.de","image":["file://n9dixlt8hnkh63aj"],"description":"Frank Heidmanns (he/him) Forschungs- und Lehrschwerpunkte in Potsdam liegen im Human-Centered Design, in Forschungsmethoden der Mensch-Computer-Interaktion (HCI) und im User Experience Design einschließlich Eye-Tracking-Technologien, der geographischen Informationsvisualisierung und dem nachhaltigen Interfacedesign."},{"name":"Camilla Rackelmann","role":"Wissenschaftliche Mitarbeiterin","email":"camilla.rackelmann@fh-potsdam.de","image":["file://6ziyqfwdcsphgfhy"],"description":"Camilla (she/her) ist Kommunikations- und Transformationsdesignerin. Sie vereint Perspektiven aus Kommunikationsdesign (B.A., HTW Berlin), Design Thinking (HPI Potsdam) und Wirtschaftskommunikation (M.A., HTW Berlin). Camillas besonderes Interesse gilt dem gemeinsamen Explorieren möglicher Zukünfte mittels des Making-Ansatzes. Komplexen Herausforderungen begegnet sie praxisnah, kritisch und mit einer guten Portion Optimismus."},{"name":"Prof. Dr. Sebastian Meier","role":"Professor für die Gestaltung von Wissensvermittlung","email":"sebastian.meier@fh-potsdam.de","image":["file://p1tchxwwamgz78cj"],"description":"An der Schnittstelle von mensch-zentrierter Gestaltung und technologischer Innovation erforscht Sebastian Meier (he/him) neue Formen der Wissensvermittlung. Von urbaner Datenvisualisierung als Werkzeuge partizipativer Teilhabe, Expertenwerkzeugen zur Unterstützungs von Entscheidungsprozessen, bis hin zu Ausstellungen und Exponaten zur  Vermittlung komplexer Sachverhalte, wird ein ganzheitlicher Ansatz verfolgt, um zielgruppengerechte Lösungen zu erforschen und entwickeln."},{"name":"Antonia Schäfer","role":"Wissenschaftliche Mitarbeiterin","email":"antonia.schaefer@fh-potsdam.de","image":["file://ir8hurqhrmlkdand"],"description":"Antonia (she/her) ist Designerin mit Schwerpunkt auf Designforschung, Zukunftsforschung, Design Research und Ko-Design. Sie bringt Sichtweisen aus Kommunikationsdesign (B.A., HTW Berlin), Design Thinking (HPI Potsdam) und Strategische Gestaltung (M.A., HfG Schwäbisch Gmünd) mit. Sie verbindet Design, Technologien (Mensch-Technik-Interaktion) und Wissensvermittlung, insbesondere für den pädagogischen Bereich. Sie unterrichtet an der HTW Berlin und forscht im Interaction Design Lab an der FH Potsdam."},{"name":"Markus Kreutzer","role":"Wissenschaftlicher Mitarbeiter","email":"markus.kreutzer@fh-potsdam.de","image":["file://fjykp7aphhhqqzrk"],"description":"Markus (he/him) ist Designer und arbeitet an der Schnittstelle von kognitiven, sozialen und technologischen Transformationen. Seine Arbeit reflektiert aktuelle Entwicklungen und eröffnet neue Möglichkeitsräume, um Diskurse anzustoßen, Verhandlungen zu fördern und Maßnahmen zu initiieren. Markus ist wissenschaftlicher Mitarbeiter an der Fachhochschule Potsdam und Dozent an der HfG Schwäbisch Gmünd. Zudem promoviert er in Mediensoziologie an der Johannes Gutenberg-Universität Mainz. Er hat einen Master in Zukunftsforschung von der Freien Universität Berlin sowie einen Bachelor in Kommunikationsdesign von der HTW Berlin."}]},"id":"c395f39f-c1a1-4123-bfe2-fd9c61632fe4","isHidden":false,"type":"team-section"}]
+
+----
+
+Headertype: false
+
+----
+
+Headercolor: #d3eefb
+
+----
+
+Footercolor: #ffffff
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: looplab ist ein Projekt des MyAppMyData-Forschungsvorhabens der Fachhochschule Potsdam.
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: true
+
+----
+
+Robotsfollow: true
+
+----
+
+Robotsarchive: true
+
+----
+
+Robotsimageindex: true
+
+----
+
+Robotssnippet: true
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: wkpcxwoutncm9hyw

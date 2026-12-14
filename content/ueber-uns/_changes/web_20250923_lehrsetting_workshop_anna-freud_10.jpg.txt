@@ -1,0 +1,17 @@
+Alt: Eine Person hält einen Workshop.
+
+----
+
+Copyright: 
+
+----
+
+Uuid: lzucduowgupy4q3v
+
+----
+
+Template: image
+
+----
+
+Lock: oCMlOsw1

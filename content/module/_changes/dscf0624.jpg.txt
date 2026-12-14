@@ -1,0 +1,17 @@
+Alt: Eine Person ordnet identifizierte Schönheitsnormen in ihrem gestalteten KI-Filter auf einer Skala zwischen KI und wir ein.
+
+----
+
+Copyright: 
+
+----
+
+Uuid: cbtkgdj3pvqvzcas
+
+----
+
+Template: image
+
+----
+
+Lock: oCMlOsw1

@@ -1,0 +1,113 @@
+Title: test insight three
+
+----
+
+Description: this is a description for an insight
+
+----
+
+Content: [{"content":{"text":"<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.</p>"},"id":"d2338d0b-7f39-4e99-addd-0cef60cba99e","isHidden":false,"type":"text"}]
+
+----
+
+Togglelink: true
+
+----
+
+Linklabel: link label
+
+----
+
+Link: https://google.com
+
+----
+
+Togglebutton: true
+
+----
+
+Buttonlabel: Button label
+
+----
+
+Buttonlink: https://google.com
+
+----
+
+Date: 2026-04-12
+
+----
+
+Readingduration: 20
+
+----
+
+Heroimage: 
+
+----
+
+Subtitle: this is a subtitle
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: voyxjyxsbvscj5ij

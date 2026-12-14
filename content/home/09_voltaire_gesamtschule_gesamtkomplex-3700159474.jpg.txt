@@ -1,0 +1,13 @@
+Alt: Voltaireschule Potsdam
+
+----
+
+Copyright: Landeshauptstadt Potsdam
+
+----
+
+Uuid: zrxuuoo1pz2zokik
+
+----
+
+Template: image

@@ -1,0 +1,17 @@
+Alt: Physischer Chatbot Prototyp
+
+----
+
+Copyright: 
+
+----
+
+Uuid: ugvcynnzppyndyym
+
+----
+
+Template: image
+
+----
+
+Lock: oCMlOsw1

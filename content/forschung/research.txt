@@ -1,0 +1,81 @@
+Title: Forschung
+
+----
+
+Blocks: [{"content":{"backgroundcolor":"#073b35","linklabel":"Zurück zur Startseite","link":"page://idwqidrpemeiup6x","headline":"Einblicke in die *Forschung*","description":"Erfahre, wie Erkenntnisse aus der Bildungs- und Designforschung in die Lernmodule einfließen und ihre Wirksamkeit in der Praxis überprüft wird.","pixels":[]},"id":"f4f6b88e-7df6-41d2-9244-e47ee46744a7","isHidden":false,"type":"stages.stage-default"},{"content":{"featuredresearch":["page://v1cdvargckckehrq","page://82leaoo5pfoe1ym8","page://sqxdgxecgzjhy5cu","page://voyxjyxsbvscj5ij"],"pixels":[{"horizontal":"left","vertical":"bottom","show-mobile":"false","horizontal-mobile":"","vertical-mobile":""}]},"id":"fa9f4c73-1e37-46ce-bb9e-5711ca2ef1a1","isHidden":true,"type":"research.insight-highlight"},{"content":{"sectionlabel":"Woran wir forschen","headline":"Publikationen","description":"Unsere letzten Veröffentlichungen.","featuredresearch":["page://f6ctxvbcilts6lpz","page://11hfnfvxenhlcopa"],"pixels":[]},"id":"1c5e1762-4bc2-48e2-9685-24904d5ce67a","isHidden":false,"type":"research.publication-highlight"},{"content":[],"id":"6ac2c243-18e9-4c50-b738-41c08b7528b5","isHidden":false,"type":"about"}]
+
+----
+
+Headertype: false
+
+----
+
+Headercolor: #073b35
+
+----
+
+Footercolor: #ffffff
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: Erfahre, wie Erkenntnisse aus der Bildungs- und Designforschung in die Lernmodule einfließen und ihre Wirksamkeit in der Praxis überprüft wird.
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: true
+
+----
+
+Robotsfollow: true
+
+----
+
+Robotsarchive: true
+
+----
+
+Robotsimageindex: true
+
+----
+
+Robotssnippet: true
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: otl7q61nkmyndnir

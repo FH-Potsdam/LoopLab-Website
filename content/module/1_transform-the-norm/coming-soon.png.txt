@@ -1,0 +1,13 @@
+Alt: 
+
+----
+
+Copyright: 
+
+----
+
+Uuid: ypgz38inbtvggstz
+
+----
+
+Template: image

@@ -1,0 +1,17 @@
+Alt: Die Außenansicht der Stadtbibliothek in Berlin-Mitte bei Nacht zeigt menschenleere Räume, die im warmen Licht leuchten. Zu sehen sind lediglich die Bücherregale.
+
+----
+
+Copyright: ZLB
+
+----
+
+Sort: 13
+
+----
+
+Uuid: lnyubp2wytfu8nhb
+
+----
+
+Template: image

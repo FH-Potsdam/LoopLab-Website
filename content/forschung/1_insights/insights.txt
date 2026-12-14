@@ -1,0 +1,97 @@
+Title: Insights
+
+----
+
+Backgroundcolor: #073b35
+
+----
+
+Linklabel: Zurück zur Übersicht
+
+----
+
+Link: page://zom2ywcmjd8xcyf5
+
+----
+
+Headline: In the loop
+
+----
+
+Description: Auf dieser Seite findet ihr Einblicke in unsere wissenschaftliche Arbeit: unfertig, ambitioniert, offen für Feedback und bereit für die Diskussion.
+
+----
+
+Headertype: false
+
+----
+
+Headercolor: #073b35
+
+----
+
+Footercolor: #f5f1ec
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: zom2ywcmjd8xcyf5

@@ -1,9 +1,13 @@
-Alt: Gefördert
+Uuid: 71k2d8i5xfa9wuqv
 
 ----
 
-Uuid: enbqt51pvcqq2n3v
+Template: images
 
 ----
 
-Template: image
+Alt: Förderhinweis mit Logo des Bundesministeriums für Bildung, Familie, Senioren, Frauen und Jugend.
+
+----
+
+Alt-decorative: 

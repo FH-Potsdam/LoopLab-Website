@@ -1,0 +1,17 @@
+Alt: Personen halten einen Workshop.
+
+----
+
+Copyright: 
+
+----
+
+Uuid: mgxnjbesufbgaw1s
+
+----
+
+Template: image
+
+----
+
+Alt-decorative: 

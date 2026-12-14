@@ -1,0 +1,82 @@
+Title: Transformatives Gestalten für einen selbstbestimmteren Umgang mit KI-Schönheitsfiltern
+
+----
+
+People:
+
+- ' Markus Kreutzer '
+- ' Sinah Gürtler '
+- ' Camilla Rackelmann '
+- ' Judith Ackermann '
+
+----
+
+Date: 2026-06-09
+
+----
+
+Url: https://doi.org/10.21240/merz/2026.3.20
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: 11hfnfvxenhlcopa

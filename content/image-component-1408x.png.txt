@@ -1,4 +1,4 @@
-Alt: 
+Alt: Schüler*innen in einem Workshop der Fachhochschule Potsdam.
 
 ----
 
@@ -6,8 +6,12 @@ Copyright:
 
 ----
 
-Uuid: nlqqtvmfagx48elw
+Uuid: fo9a9wxdvico0pkz
 
 ----
 
 Template: image
+
+----
+
+Alt-decorative: 

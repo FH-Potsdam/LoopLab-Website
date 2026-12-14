@@ -1,9 +1,13 @@
-Alt: 
+Alt: Logo des Interaction Design Lap an der Fachhochschule Potsdam.
 
 ----
 
-Uuid: dlznquz8sqjctjbt
+Uuid: zn8qe1w0n5ukvi4y
 
 ----
 
 Template: image
+
+----
+
+Alt-decorative: 

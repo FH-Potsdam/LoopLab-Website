@@ -1,0 +1,17 @@
+Alt: KI icon
+
+----
+
+Copyright: 
+
+----
+
+Uuid: bgd3f3zmferbfcg4
+
+----
+
+Template: image
+
+----
+
+Lock: oCMlOsw1

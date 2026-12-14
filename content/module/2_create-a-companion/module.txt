@@ -1,0 +1,108 @@
+Title: Wie Chatbots Freundschaften verändern.
+
+----
+
+Tag: Create a Companion
+
+----
+
+Topics: Filter
+
+----
+
+Duration: 6 x 45 min
+
+----
+
+Headline: Wie KI-Chatbots Freundschaften verändern.
+
+----
+
+Description: Schüler*innen erkunden in diesem Modul, wie vermenschlichte, widerspruchsarme KI-Chatbots das eigene Verständnis von Freundschaft, soziale Erwartungen und zwischenmenschliche Beziehungsdynamiken beeinflussen können.
+
+----
+
+Showanchor: true
+
+----
+
+Anchorlabel: Ablauf ansehen
+
+----
+
+Anchor: 28fbcf2f-e562-40cc-a8a6-0716c4b32fbd
+
+----
+
+Titleimage:
+
+- file://z5q5tgrrldssktsf
+- file://ta027amsikpysuwx
+
+----
+
+Blocks: [{"content":{"backgroundcolor":"#d3eefb","headline":"Entwerfe deinen eigenen Beratungs Chatbot - für Fragen und Konflikte rund um Freundschaft.","fact":[{"title":"Lernziel","illustration":["file://29aea12z2tgxxeor"],"description":"Der Kurs stärkt reflexive KI-Kompetenzen und fördert Problemlösen, kritisches Denken, Kreativität und Zusammenarbeit durch ko-kreatives Gestalten."},{"title":"Fächer","illustration":["file://sqk6azesvgzkg7ng"],"description":"Fachübergreifend, besonders geeignet in den Fächern Kunst, Politik, Ethik, Philosophie, Informatik."},{"title":"Voraussetzungen","illustration":["file://obhrh5czctldvypz"],"description":"Beamer oder Smartboard, internetfähige Geräte."}]},"id":"baa573f8-9482-4034-a697-c2e29a6061b1","isHidden":false,"type":"content-facts"},{"content":{"backgroundcolor":"#f5f1ec","sectionlabel":"Modulaufbau","headline":"Schritt für Schritt","description":"Vier Phasen führen die Schüler*innen durch das Modul.","togglelink":"false","linklabel":"","link":"","togglebutton":"false","buttonlabel":"Voller Material-Download bald verfügbar","buttonlink":"","pixels":[]},"id":"2fca548e-b88d-4054-92f5-a95a56af9923","isHidden":false,"type":"content-centered"},{"content":{"items":[{"title":"Individueller Zugang zum Thema Freundschaft","phase":"Einbettung","lessonlength":"1 x 45","description":"Nach einem kurzen Warm-up erfolgt der Einstieg in das Modul über ein persönliches Objekt, das für die Schüler*innen Freundschaft repräsentiert. Dieses Objekt dient als lebensweltlicher Ankerpunkt für die weitere Auseinandersetzung mit dem Thema. In Kleingruppen analysieren die Teilnehmenden, welche Werte und Herausforderungen sie mit Freundschaft verbinden.","material":[],"images":["file://oe81eqaasyc2krfz"]},{"title":"KI-Chatbots gestalten","phase":"Prototyping","lessonlength":"3 x 45","description":"In der ersten Prototyping-Phase entwickeln die Schüler*innen ausgehend von den zuvor identifizierten Herausforderungen Ideen für einen Beratungs-Chatbot. Sie entwerfen auf Papier mögliche Chatverläufe und leiten daraus Eigenschaften und Verhaltensweisen für dessen Beratungsrolle ab. In der zweiten Prototyping-Phase werden die erarbeiteten Eigenschaften in einen übergeordneten Prompt (Systemprompt) übertragen, der das Verhalten und die Kommunikation des Chatbots bestimmt. Anschließend testen andere Schüler*innen den digitalen Prototypen.","material":[],"images":["file://oe81eqaasyc2krfz"]},{"title":"Wie wollen wir mit vermenschlichten Chatbots umgehen?","phase":"Reflexion","lessonlength":"1 x 45","description":"In der Reflexionsphase gewinnen die Schüler*innen zunächst einen Einblick in die Funktionsweise großer Sprachmodelle. Darauf aufbauend untersuchen sie ihre selbst entwickelten Chatbots auf vermenschlichte Eigenschaften  und bestätigende, widerspruchsarme Interaktionsweisen. Gemeinsam reflektieren sie, welche Auswirkungen die intensive Nutzung solcher Chatbots auf zwischenmenschliche Beziehungen zukünftig haben könnten. Mithilfe der Futures-Wheel-Methode entwickeln und diskutieren die Schüler*innen mögliche Szenarien, wie sich Freundschaften und unsere Erwartungen an diese durch intensive Interaktionen mit KI-Chatbots verändern könnten.","material":[],"images":["file://oe81eqaasyc2krfz"]},{"title":"Die Grenzen von gängigen KI-Chatbots","phase":"Transformation","lessonlength":"1 x 45","description":"In der letzten Phase loten die Schüler*innen die Grenzen von KI-Chatbots aus, indem sie die zuvor analysierten Eigenschaften gezielt verändern. Durch die Anpassung ihrer Systemprompts entwickeln sie alternative Chatbot-Prototypen, die entweder besonders menschenähnlich oder bewusst technisch kommunizieren. In der Interaktion mit diesen Prototypen erkunden sie, inwieweit sich charakteristische Eigenschaften von KI-Chatbots verändern lassen und wo sie dabei an die Grenzen der gängigen Systeme stoßen.","material":[],"images":["file://oe81eqaasyc2krfz"]}]},"id":"28fbcf2f-e562-40cc-a8a6-0716c4b32fbd","isHidden":false,"type":"accordion"},{"content":{"backgroundcolor":"#073b35","sectionlabel":"","headline":"Einblicke in das Modul","description":"Wie sieht die Arbeit mit den Materialien im Unterricht aus? Die folgenden Eindrücke zeigen Beispiele aus den Lernphasen der Schüler*innen und ausgewählte Ergebnisse aus dem Modul.","images":[{"image":["file://ugvcynnzppyndyym"],"caption":"Prototyp eines Freundschafts-Bots"},{"image":["file://ynemy3xqorwrszmg"],"caption":"In die Zukunft denken zum Thema KI & Freundschaft"}],"pixels":[]},"id":"76983b04-7782-459f-8200-cfa9c38a57a4","isHidden":false,"type":"content.image-slider"},{"content":{"sectionlabel":"Andere Module","headline":"Weitere Themen für den Unterricht","description":"Ob für Projektwochen oder den regulären Unterricht, entdecke die aktuellen Lernmodule von looplab und setze sie flexibel nach deinem Bedarf ein.","actions":"button","linklabel":"","link":"","buttonlabel":"Module entdecken","buttonlink":"page://kpgtxmjaclmddglh","featuredmodules":"module/transform-the-norm, module/modifiying-memories","pixels":[]},"id":"79cc0cf8-0285-43c9-bb66-33b1def31908","isHidden":false,"type":"modules.slider"},{"content":{"backgroundcolor":"#ffffff","sectionlabel":"Wissenschaft","headline":"Neueste Einblicke in die Forschung","description":"Erfahre, wie looplab die entwickelten Module wissenschaftlich begleitet und welche Erkenntnisse aus Bildungs- und Designforschung in die Praxis einfließen.","togglelink":"false","linklabel":"","link":"","togglebutton":"false","buttonlabel":"","buttonlink":"","pixels":[{"horizontal":"left","vertical":"top","show-mobile":"false","horizontal-mobile":"","vertical-mobile":""}]},"id":"7450e2d1-a4c4-44e3-94d1-0c76ca1891c3","isHidden":false,"type":"content-centered"},{"content":{"backgroundcolor":"#ffffff","featuredresearch":["page://11hfnfvxenhlcopa","page://f6ctxvbcilts6lpz"],"pixels":[]},"id":"ff53e380-05bc-42f7-88cb-c2cf7a7f62a6","isHidden":false,"type":"research.research-teaser"},{"content":[],"id":"bc24a0a9-0c73-4dde-bb15-3a2fd2bd3722","isHidden":false,"type":"about"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: naeyhdtiysdnagqn

@@ -1,0 +1,17 @@
+Alt: Beamer icon
+
+----
+
+Copyright: 
+
+----
+
+Uuid: blzzh2mpr56ug8ng
+
+----
+
+Template: image
+
+----
+
+Alt-decorative: 

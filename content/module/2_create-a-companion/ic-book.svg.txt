@@ -1,0 +1,21 @@
+Alt: Buch icon
+
+----
+
+Copyright: 
+
+----
+
+Uuid: sqk6azesvgzkg7ng
+
+----
+
+Template: image
+
+----
+
+Sort: 2
+
+----
+
+Alt-decorative: 
