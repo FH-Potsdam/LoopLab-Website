@@ -1,0 +1,23 @@
+{
+    "name": "woven/llms-txt",
+    "description": "Kirby plugin that generates /llms.txt and .md pages for every page, following the llms.txt specification (https://llmstxt.org/)",
+    "type": "kirby-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Eric Wätke"
+        }
+    ],
+    "require": {
+        "getkirby/composer-installer": "^1.2",
+        "getkirby/cms": "^5.0"
+    },
+    "extra": {
+        "installer-name": "llms-txt"
+    },
+    "config": {
+        "allow-plugins": {
+            "getkirby/composer-installer": true
+        }
+    }
+}

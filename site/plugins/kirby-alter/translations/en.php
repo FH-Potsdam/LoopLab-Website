@@ -1,0 +1,33 @@
+<?php
+
+return array(
+	'medienbaecker.alter.title'                    => 'Alt texts',
+	'medienbaecker.alter.noImages'                 => 'No images found',
+	'medienbaecker.alter.noAltText'                => 'No alt text',
+	'medienbaecker.alter.decorative'               => "Doesn't need alt text",
+	'medienbaecker.alter.error'                    => 'Failed to save changes',
+	'medienbaecker.alter.image'                    => 'image',
+	'medienbaecker.alter.images'                   => 'images',
+	'medienbaecker.alter.notAuthenticated'         => 'Not authenticated',
+	'medienbaecker.alter.noPermission'             => 'You are not allowed to edit this file',
+	'medienbaecker.alter.invalidField'             => 'Invalid field',
+	'medienbaecker.alter.imageNotFound'            => 'Image not found',
+	'medienbaecker.alter.success'                  => 'Changes saved successfully',
+	'medienbaecker.alter.generate.label'           => 'Generate',
+	'medienbaecker.alter.generate.translate'       => 'Translate',
+	'medienbaecker.alter.generate.success.all'     => 'Generated {{ count }} alt texts',
+	'medienbaecker.alter.generate.success.one'     => 'Alt text generated',
+	'medienbaecker.alter.generate.success.translated.one' => 'Alt text translated',
+	'medienbaecker.alter.generate.none'            => 'No alt text generated',
+	'medienbaecker.alter.generate.failed'          => 'Failed to generate alt text',
+	'medienbaecker.alter.generate.disabled'        => 'Panel generation is disabled',
+	'medienbaecker.alter.api.key.missing'          => 'Claude API key is missing',
+	'medienbaecker.alter.filter.all'               => 'All images',
+	'medienbaecker.alter.filter.saved'             => 'Saved',
+	'medienbaecker.alter.filter.unsaved'           => 'Unsaved',
+	'medienbaecker.alter.filter.missing'           => 'No alt text',
+	'medienbaecker.alter.parentDraft'              => 'Parent: Draft',
+	'medienbaecker.alter.generate.scope.current'   => 'Current language',
+	'medienbaecker.alter.generate.scope.all'       => 'All languages',
+	'medienbaecker.alter.generate.stop'            => 'Stop'
+);

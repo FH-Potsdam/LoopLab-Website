@@ -1,0 +1,10 @@
+blueprint: block
+icon: card-image
+name: About the Project
+fields:
+  info:
+    type: info
+    label: Info
+    text: |
+      The content of this About Block is set globally. <a href="{{ kirby.site.url }}/panel/site?tab=about">Go here to change the global settings.</a>
+      Use the <i>Image</i> Block to get a configurable block.

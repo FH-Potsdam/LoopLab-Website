@@ -1,0 +1,112 @@
+section.stage-hero {
+  padding: var(--vertical-margin-v-margin-desktop-m) 0;
+  background: var(--background-background-primary-invert);
+  overflow: hidden;
+  position: relative;
+
+  @media (min-width: 769px) {
+    &:before {
+      top: 15%;
+    }
+    &:after {
+      top: 0;
+    }
+  }
+
+  .headline-container {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: var(--spacing-spacing-s);
+    grid-column-start: 2;
+    grid-column-end: 7;
+
+    @media (min-width: 1440px) {
+      grid-column-start: 3;
+      grid-column-end: 8;
+    }
+
+    .by-fhp {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 6px;
+
+      span {
+        width: max-content;
+        color: var(--text-text-secondary-invert);
+        opacity: 0.6;
+      }
+
+      img {
+        height: 18px;
+      }
+    }
+  }
+
+  .description-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-spacing-sm);
+    grid-column-start: 8;
+    grid-column-end: 13;
+    align-items: flex-start;
+
+    @media (min-width: 1440px) {
+      grid-column-start: 9;
+      grid-column-end: 14;
+    }
+  }
+
+  p {
+    color: var(--text-text-primary-invert);
+  }
+}
+
+@media (max-width: 1145px) {
+  section.stage-hero {
+    .headline-container {
+      grid-column-start: 2;
+      grid-column-end: 6;
+    }
+
+    .description-container {
+      grid-column-start: 6;
+      grid-column-end: 10;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  section.stage-hero {
+    padding: var(--spacing-spacing-md) 0;
+
+    .grid {
+      .headline-container {
+        align-items: center;
+        text-align: center;
+        flex-direction: column-reverse;
+        gap: var(--spacing-spacing-xs);
+
+        .by-fhp {
+          justify-content: center;
+        }
+      }
+
+      .description-container {
+        align-items: center;
+        text-align: center;
+        gap: var(--spacing-spacing-md);
+      }
+    }
+    .headline-container {
+      grid-column-start: main-start;
+      grid-column-end: main-end;
+    }
+
+    .description-container {
+      grid-column-start: main-start;
+      grid-column-end: main-end;
+    }
+  }
+}

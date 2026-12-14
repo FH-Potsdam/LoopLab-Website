@@ -1,0 +1,113 @@
+Title: insight 2
+
+----
+
+Description: 1
+
+----
+
+Content: 
+
+----
+
+Togglelink: false
+
+----
+
+Linklabel: 
+
+----
+
+Link: 
+
+----
+
+Togglebutton: false
+
+----
+
+Buttonlabel: 
+
+----
+
+Buttonlink: 
+
+----
+
+Date: 2026-08-12
+
+----
+
+Readingduration: 1
+
+----
+
+Heroimage: 
+
+----
+
+Subtitle: 
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: aj2zvbltitvuocyd

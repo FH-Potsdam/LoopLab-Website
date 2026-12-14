@@ -1,0 +1,7 @@
+section.modules-list {
+  padding: 0 0 var(--vertical-margin-v-margin-desktop-xxl) 0;
+
+  @media (max-width: 768px) {
+    padding: var(--vertical-margin-v-margin-desktop-m) 0;
+  }
+}

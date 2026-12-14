@@ -1,0 +1,78 @@
+.dropdown {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-spacing-xs);
+
+    .dropdown-label {
+        font-family: var(--font-family-secondary);
+        font-size: var(--global--label);
+        font-weight: 600;
+        color: var(--text-text-primary);
+        line-height: 1.2;
+    }
+
+    .dropdown-field {
+        position: relative;
+    }
+
+    .dropdown-select {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 100%;
+        height: 48px;
+        padding: 0 calc(var(--spacing-spacing-xs) + 32px) 0 var(--spacing-spacing-xs);
+        font-family: var(--font-family-secondary);
+        font-size: var(--global--input-field);
+        line-height: 1;
+        color: var(--text-text-empty);
+        background-color: var(--surface-surface-primary);
+        border: 1px solid var(--stroke-stroke-light);
+        border-radius: 0;
+        cursor: pointer;
+        transition: border-color 0.15s ease;
+        outline: none;
+
+        &:valid {
+            color: var(--text-text-primary);
+        }
+
+        &:hover {
+            border-color: var(--stroke-stroke-primary);
+        }
+
+        &:focus {
+            border-color: var(--stroke-stroke-primary);
+        }
+    }
+
+    .dropdown-icon {
+        position: absolute;
+        right: var(--spacing-spacing-xs);
+        top: 50%;
+        transform: translateY(-50%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 24px;
+        height: 24px;
+        background-color: var(--surface-surface-primary-invert);
+        pointer-events: none;
+
+        svg {
+            display: block;
+            color: var(--text-text-primary-invert);
+        }
+    }
+
+    .dropdown-select:hover ~ .dropdown-icon {
+        background-image: linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.12) 0%,
+            rgba(255, 255, 255, 0.12) 100%
+        ), linear-gradient(
+            90deg,
+            rgb(19, 19, 19) 0%,
+            rgb(19, 19, 19) 100%
+        );
+    }
+}

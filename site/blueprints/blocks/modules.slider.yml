@@ -1,0 +1,67 @@
+blueprint: block
+icon: modules-slider
+name: Modules Slider
+label: '{{headline}}'
+tabs:
+  content:
+    fields:
+      sectionLabel:
+        label: Section label
+        type: text
+      headline:
+        label: Headline
+        type: textarea
+        buttons:
+          - bold
+          - italic
+      description:
+        label: Description
+        type: textarea
+        buttons:
+          - bold
+          - italic
+      actions:
+        label: Action type
+        options:
+          link: Link
+          button: Button
+        type: select
+      linkLabel:
+        label: Link label
+        type: text
+        when:
+          actions: link
+      link:
+        label: Page link
+        type: link
+        when:
+          actions: link
+      buttonLabel:
+        label: Button label
+        type: text
+        when:
+          actions: button
+      buttonLink:
+        label: Page link
+        type: link
+        when:
+          actions: button
+      featuredModules:
+        label: Featured Modules
+        type: multiselect
+        options:
+          type: query
+          query: site.index.template("module")
+          text: '{{ page.title }}'
+          value: '{{ page.uri }}'
+      info:
+        type: info
+        text: |
+          To add Modules, you need to do the following:
+
+          <ol>
+            <li>Create a Module <a href="{{ kirby.site.url }}/panel/site">here</a> in the modules section.</li>
+            <li>Set the visibility to <i>Unlisted</i> or <i>Public</i></li>
+            <li>Select them in the input above</li>
+          </ol>
+      pixels: fields/pixels

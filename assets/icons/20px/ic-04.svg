@@ -1,0 +1,15 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="15" y="3" width="2" height="2" transform="rotate(90 15 3)" fill="currentColor"/>
+<rect x="15" y="5" width="2" height="2" transform="rotate(90 15 5)" fill="currentColor"/>
+<rect x="15" y="11" width="2" height="2" transform="rotate(90 15 11)" fill="currentColor"/>
+<rect x="15" y="7" width="2" height="2" transform="rotate(90 15 7)" fill="currentColor"/>
+<rect x="15" y="13" width="2" height="2" transform="rotate(90 15 13)" fill="currentColor"/>
+<rect x="7" y="3" width="2" height="2" transform="rotate(90 7 3)" fill="currentColor"/>
+<rect x="7" y="7" width="2" height="2" transform="rotate(90 7 7)" fill="currentColor"/>
+<rect x="7" y="9" width="2" height="2" transform="rotate(90 7 9)" fill="currentColor"/>
+<rect width="2" height="2" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 15 17)" fill="currentColor"/>
+<rect x="7" y="5" width="2" height="2" transform="rotate(90 7 5)" fill="currentColor"/>
+<rect x="13" y="9" width="2" height="2" transform="rotate(90 13 9)" fill="currentColor"/>
+<rect x="11" y="9" width="2" height="2" transform="rotate(90 11 9)" fill="currentColor"/>
+<rect x="9" y="9" width="2" height="2" transform="rotate(90 9 9)" fill="currentColor"/>
+</svg>

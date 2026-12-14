@@ -1,0 +1,37 @@
+.tag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-spacing-3xs);
+  padding: var(--spacing-spacing-2xs);
+  font-size: 0.875rem;
+  width: fit-content;
+  height: 28px;
+  border: none;
+  background-color: transparent;
+
+  &:is(button) {
+    cursor: pointer;
+  }
+
+  &.filled {
+    background-color: var(--surface-surface-primary);
+    color: var(--text-text-secondary);
+  }
+
+  &.dashed {
+    border: 1px dotted var(--text-text-secondary);
+    color: var(--text-text-secondary);
+  }
+
+  &.selected {
+    background-color: var(--surface-surface-primary-invert);
+    color: var(--text-text-primary-invert);
+
+    &::after {
+      content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16'%3E%3Cpath fill='%23fff' d='M3.56 3.56h1.33v1.33H3.56zM6.23 6.21h1.33v1.33H6.23zM8.9 8.88h1.33v1.33H8.9zM4.9 4.9v1.33h1.33V4.9zM7.56 7.55v1.33H8.9V7.55zM10.23 10.21v1.33h1.33v-1.33zM11.56 11.55v1.33h1.33v-1.33zM12.9 3.56h-1.33V4.9h1.33zM10.23 6.21H8.9v1.33h1.33zM7.56 8.88H6.23v1.33h1.33zM11.56 4.9v1.32h-1.33V4.9z'/%3E%3Cpath fill='%23fff' d='M8.9 7.55v1.33H7.55V7.55zM6.23 10.21v1.33H4.9v-1.33zM4.9 11.55v1.33H3.55v-1.33z'/%3E%3C/svg%3E");
+      height: 16px;
+      width: 16px;
+    }
+  }
+}

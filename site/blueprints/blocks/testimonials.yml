@@ -1,0 +1,21 @@
+blueprint: block
+icon: testimonials
+label: '{{headline}}'
+name: Testimonials
+fields:
+  headline:
+    type: text
+    required: true
+  testimonials:
+    fields:
+      quote:
+        buttons: false
+        required: true
+        type: textarea
+      school:
+        required: true
+        type: text
+      role:
+        required: true
+        type: text
+    type: structure

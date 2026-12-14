@@ -1,0 +1,85 @@
+Title: Publikationen
+
+----
+
+Headline: Publikationen
+
+----
+
+Content: Auf dieser Seite findet ihr Einblicke in unsere aktuellen Überlegungen aus wissenschaftlichen unserer Arbeit – begleitet uns auf den Weg zu neuen Ufern und Gedanken im Prozess: unfertig, ambitioniert, feedbackwürdig, bereit für Diskussion.
+
+----
+
+Headertype: false
+
+----
+
+Headercolor: #d3eefb
+
+----
+
+Footercolor: #d3eefb
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: qk6srrj3kxsvyoi5

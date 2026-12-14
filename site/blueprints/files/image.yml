@@ -1,0 +1,12 @@
+accept:
+  mime: image/*
+  type: image
+
+blueprint: file
+
+fields:
+  alt:
+    required: true
+    type: text
+  copyright:
+    type: text

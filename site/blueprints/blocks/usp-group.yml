@@ -1,0 +1,41 @@
+blueprint: block
+fields:
+  usps:
+    fields:
+      title:
+        required: true
+        type: textarea
+        buttons:
+          - bold
+          - italic
+      description:
+        required: true
+        type: textarea
+        buttons:
+          - bold
+          - italic
+      link:
+        required: false
+        type: link
+      type:
+        default: mode-1
+        options:
+          - value: mode-1
+            text: USP Grafik 1
+            icon: mode-1
+          - value: mode-2
+            text: USP Grafik 2
+            icon: mode-2
+          - value: mode-3
+            text: USP Grafik 3
+            icon: mode-3
+          - value: mode-4
+            text: USP Grafik 4
+            icon: mode-4
+        type: toggles
+        required: true
+        labels: false
+        grow: false
+    type: structure
+icon: block-usp-group
+name: USP-Group

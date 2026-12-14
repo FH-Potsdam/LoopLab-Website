@@ -1,0 +1,12 @@
+blueprint: block
+name: Insight Highlight
+icon: bolt
+fields:
+  featuredResearch:
+    label: Featured Insights
+    layout: cardlets
+    query: page.index.filterBy('intendedTemplate', 'in', ['insight'])
+    type: pages
+    min: 1
+    max: 4
+  pixels: fields/pixels

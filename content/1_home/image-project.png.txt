@@ -1,0 +1,13 @@
+Alt: Wilkommen an der FH Potsdam
+
+----
+
+Copyright: LoopLab
+
+----
+
+Uuid: cdvs6vuua7vqu8r5
+
+----
+
+Template: image

@@ -1,0 +1,115 @@
+Title: Wie wird unser Bild von Schönheit durch KI geprägt?
+
+----
+
+Tag: Deepfakes
+
+----
+
+Topics: Deepfakes
+
+----
+
+Duration: 6 × 45 Min
+
+----
+
+Headline: Wie wird unser Bild von Schönheit durch KI geprägt?
+
+----
+
+Description: In diesem Modul erkunden Schüler*innen, wie KI-gestützte Bildsysteme gesellschaftliche Schönheitsideale, dessen Sichtbarkeit und das eigene Bild von Identität beeinflussen.
+
+----
+
+Showanchor: true
+
+----
+
+Anchorlabel: Phasen ansehen
+
+----
+
+Anchor: 95c8f875-4604-4f19-b3e9-319a56b2a1f1
+
+----
+
+Titleimage:
+
+- file://dc66hbksv2aekw32
+- file://kz1ugt8vughlgdii
+
+----
+
+Blocks: [{"content":{"backgroundcolor":"#f5f1ec","sectionlabel":"Modulaufbau","headline":"Schritt für Schritt","description":"Mehrere aufeinander aufbauende Phasen führen Schüler*innen durch das Modul.","togglelink":"false","linklabel":"","link":"","togglebutton":"true","buttonlabel":"Alles herunterladen","buttonlink":"","pixels":[]},"id":"95c8f875-4604-4f19-b3e9-319a56b2a1f1","isHidden":false,"type":"content-centered"},{"content":{"items":[{"title":"Schritt 1","phase":"Phase 1","lessonlength":"1×45","description":"Beschreibung","material":["file://jlajk7zbsexxpaoj"],"images":[]},{"title":"Schritt 2","phase":"Phase 2","lessonlength":"2×90","description":"Beschreibung 2","material":["file://kk4tlqbiezlpiysm"],"images":[]}]},"id":"d196ac79-61c6-469a-b56e-6dff9496092c","isHidden":false,"type":"accordion"}]
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: grnghygr0gyr6yat
+
+----
+
+Images:
+
+- file://dc66hbksv2aekw32
+- file://kz1ugt8vughlgdii

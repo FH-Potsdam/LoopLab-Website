@@ -1,0 +1,73 @@
+{
+  "project_name": "looplab",
+  "format_on_save": "on",
+  "language_servers": [
+    "!tailwindcss-language-server",
+    "..."
+  ],
+  "lsp": {
+    "yaml-language-server": {
+      "settings": {
+        "yaml": {
+          "keyOrdering": false,
+          "format": {
+            "singleQuote": true
+          },
+          "schemas": {
+            "https://raw.githubusercontent.com/bnomei/kirby-schema/refs/heads/main/kirby5-blueprints.schema.json": [
+              "site/blueprints/**/*.yml",
+              "site/blueprints/**/*.yaml"
+            ],
+          },
+          "schemaStore": {
+            "enable": false,
+          },
+        }
+      }
+    },
+  },
+  "languages": {
+    "YAML": {
+      "format_on_save": "on",
+      "formatter": "language_server",
+      "code_actions_on_format": {
+        "source.fixAll.yaml-language-server": true
+      }
+    },
+    "PHP": {
+      "format_on_save": "on",
+      "enable_language_server": true,
+      "language_servers": [
+        "intelephense",
+        "!phpactor"
+      ],
+      "formatter": "language_server"
+    },
+    "CSS": {
+      "hard_tabs": true,
+      "tab_size": 4,
+      "colorize_brackets": true,
+      "formatter": "prettier"
+    },
+    "JavaScript": {
+      "hard_tabs": true,
+      "tab_size": 4,
+      "colorize_brackets": true,
+      "formatter": "prettier"
+    }
+  },
+  "file_scan_exclusions": [
+    "**/.git",
+    "**/.svn",
+    "**/.hg",
+    "**/.jj",
+    "**/CVS",
+    "**/.DS_Store",
+    "**/Thumbs.db",
+    "**/.classpath",
+    "**/.setting",
+    "kirby/**",
+    "vendor/**",
+    // "site/plugins/**"
+  ]
+}

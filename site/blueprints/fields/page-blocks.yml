@@ -1,0 +1,49 @@
+blueprint: field
+fieldsets:
+  stages:
+    fieldsets:
+      - stages.hero
+      - stages.stage-default
+    label: Stages
+    type: group
+  text:
+    fieldsets:
+      - content-horizontal-card
+      - content-two-columns
+      - content-one-column
+      - content-centered
+      - content-image
+      - content-facts
+      - content-columns-icons
+      - content-image-banner
+      - content-rich-text
+      - content.image-slider
+    label: Content
+    type: group
+  research:
+    fieldsets:
+      - research.research-teaser
+      - research.insight-highlight
+      - research.publication-highlight
+    label: Research Related
+    type: group
+  modules:
+    fieldsets:
+      - modules.slider
+      - modules.quick-filter
+      - modules.list
+    label: Module Related
+    type: group
+  various:
+    fieldsets:
+      - team-section
+      - accordion
+      - design-reflection-process
+      - usp-group
+      - newsletter
+      - slider
+      - testimonials
+      - about
+    label: Allgemeines
+    type: group
+type: blocks

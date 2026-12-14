@@ -1,0 +1,81 @@
+Title: Impressum
+
+----
+
+Blocks: [{"content":{"text":"<h2>Impressum</h2><h3>Herausgeber*in</h3><p>Fachhochschule Potsdam<br>University of Applied Sciences<br>Kiepenheuerallee 5<br>14469 Potsdam</p><p>Tel. +49 331 580-00<br>Fax +49 331 580-1009<br>E-Mail: info­@fh-potsdam.de</p><p>Die Fachhochschule Potsdam ist eine Körperschaft des Öffentlichen Rechts. Sie wird durch die Präsidentin Prof. Dr. Eva Schmitt-Rodermund vertreten.</p><h3>Zuständige Aufsichtsbehörde</h3><p>Ministerium für Wissenschaft, Forschung und Kultur des Landes Brandenburg<br>Dortustraße 36<br>14467 Potsdam<br><a href=\"http://www.mwfk.brandenburg.de/\" target=\"_blank\" title=\"Website des Ministeriums für Wissenschaft, Forschung und Kultur des Landes Brandenburg (externer Link, öffnet neues Fenster)\">www.mwfk.brandenburg.de</a></p><h3>Umsatzsteuer-Identifikationsnummer</h3><p>gemäß § 27 a Umsatzsteuergesetz: DE 811920300</p><h3>Inhaltliche Verantwortlichkeit gemäß § 5 Digitale-Dienste-Gesetz (DDG)&nbsp;und § 18 Abs. 2 Medienstaatsvertrag (MStV)</h3><p>Die zentralen Seiten der Fachhochschule Potsdam werden von der Stabsstelle Marketing und Content-Management redaktionell betreut. Fragen oder inhaltliche Anmerkungen schicken Sie bitte an webredaktion­@fh-potsdam.de.<br><br>Alle Einrichtungen und Organe der Fachhochschule Potsdam (z.&nbsp;B. Fachbereiche, Wissenschaftlichen Einrichtungen, der Bereich Studienangelegenheiten, Bibliothek, Senat, AStA, Personalrat, interdisziplinäre Arbeitsgruppen) erstellen ihre Webseiten in eigener Verantwortung. Die Richtigkeit und Aktualität der Inhalte fallen demgemäß in die Zuständigkeit der Erstellerinnen und Ersteller der einzelnen Seiten bzw. liegt bei der/dem Vertretungsberechtigten der jeweils zuständigen Einrichtung bzw. bei der von ihr/ihm autorisierten Person.<br><br>Die offiziellen Social-Media-Kanäle der Fachhochschule Potsdam werden von der Stabsstelle Marketing und Content-Management&nbsp;betrieben. Alle weiteren Social-Media-Präsenzen sowie Profile der Fachbereiche und einzelner Arbeits-, Projekt- oder Hochschulgruppen liegen in der Verantwortung der jeweiligen Erstellerinnen und Ersteller.</p><p>Für die zweisprachige Darstellung der Inhalte benutzt die Fachhochschule Potsdam eine automatische Übersetzung mit optionaler redaktioneller Nachbearbeitung. Mehr Informationen zu den Funktionen von DeepL finden Sie auf der <a href=\"https://www.deepl.com/pro-api?cta=header-pro-api\" target=\"_blank\" title=\"Mehr Informationen zum Übersetzungsprogramm DeepL (externer Link, öffnet neues Fenster)\">Website des Anbieters</a>.&nbsp; &nbsp;<br><br>Die Fachhochschule Potsdam verzichtet für alle durch die Stabsstelle Marketing und Content-Management&nbsp;betreuten Webseiten auf sogenannte Social Plugins und folgt damit einer Empfehlung der Landesbeauftragten für den Datenschutz und das Recht auf Akteneinsicht des Landes Brandenburg.</p><h3>Technische Umsetzung</h3><p>woven GbR<br>Hessestraße. 3<br>14469 Potsdam<br><a href=\"https://woven.design/\" target=\"_blank\" title=\"Zur Website von woven (externer Link, öffnet neues Fenster)\">Website</a></p><h3>Quellenangaben für Bilder und Videos</h3><p>Soweit nicht anders benannt: © FH Potsdam&nbsp;</p><h3>Urheberrechtshinweis</h3><p>Alle veröffentlichten Inhalte (Layout, Texte, Bilder, Grafiken usw.) wurden – soweit nicht anders ersichtlich – von der Fachhochschule Potsdam erstellt und unterliegen dem Urheberrecht. Die Inhalte dürfen damit zum Beispiel nur mit ausdrücklicher vorheriger Zustimmung der Fachhochschule kopiert, vervielfältigt, bearbeitet oder übersetzt werden. Auch die Einspeicherung, Verarbeitung bzw. Wiedergabe von Inhalten in Datenbanken oder anderen elektronischen Medien und Systemen ist nur mit Genehmigung des Rechteinhabers zulässig. Unberührt davon bleibt das \"Kopieren\" der Dateien auf den eigenen Rechner, um sich die WWW-Seiten auf einem Browser anzuschauen. Ausgenommen sind ebenfalls die Pressemitteilungen. Sie sind dem Inhalt nach von jedermann frei und ohne besondere Genehmigung weiterverwendbar. Die Nutzung der anderen allgemein zugänglichen Texte – auch auszugsweise – durch Dritte ausschließlich zum privaten, wissenschaftlichen und nichtgewerblichen Gebrauch ist nur unter der Bedingung gestattet, dass die Fachhochschule Potsdam als Urheber genannt wird. Die Nutzung der anderen Inhalte, wie beispielsweise der Bilder und Grafiken, ist nicht gestattet. Sollten Sie jedoch Interesse an einem Nutzungsrecht haben, wenden Sie sich bitte an webredaktion@fh-potsdam.de.</p><h3>Datenschutzhinweis</h3><p>Alle Informationen zum Schutz Ihrer Daten finden Sie in unseren <a href=\"https://www.fh-potsdam.de/datenschutz\" title=\"\">Datenschutzbestimmungen</a>.</p><h3>Haftungsausschluss</h3><p>Die Inhalte der Webseiten der Fachhochschule Potsdam wurden mit größtmöglicher Sorgfalt erstellt. Es wird keine Gewähr für die Vollständigkeit, Richtigkeit oder Aktualität sowie die jederzeitige Verfügbarkeit der bereitgestellten Informationen übernommen. Eine Haftung für Schäden, die aus der Nutzung oder Nichtnutzung der auf dieser Webseiten angebotenen Informationen oder das Aufrufen oder Herunterladen von Daten wird ausgeschlossen.</p><h3>Haftung für Links und Verweise</h3><p>Die Webseite der Fachhochschule Potsdam enthält Links zu Webseiten Dritter, auf deren Inhalt die Fachhochschule Potsdam keinen Einfluss hat. Durch diese Links wird lediglich der Zugang zur Nutzung fremder Inhalte nach § 8 Telemediengesetz ermöglicht. Bei der erstmaligen Verknüpfung mit einem anderen Internetangebot wurde der fremde Inhalt auf eine mögliche zivilrechtliche oder strafrechtliche Verantwortlichkeit geprüft. Für Schäden, die aus der Nutzung oder Nichtnutzung dieser Informationen entstehen, haftet ausschließlich der Betreiber der Webseite, auf die verwiesen wurde.<br><br>Bei Informationen zu Verweisen auf verlinkte Seiten mit rechtswidrigen Inhalten werden diese Verlinkungen schnellstmöglich aufgehoben, soweit dies technisch möglich und zumutbar ist. Bitte melden Sie uns Rechtsverstöße an webredaktion@fh-potsdam.de.</p>","togglelink":"false","linklabel":"","link":"","togglebutton":"false","buttonlabel":"","buttonlink":""},"id":"a299b57b-e38b-4083-967b-737a7fa48281","isHidden":false,"type":"content-rich-text"}]
+
+----
+
+Headertype: false
+
+----
+
+Headercolor: #ffffff
+
+----
+
+Footercolor: #d3eefb
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: dotzgtzm7ttwg05k

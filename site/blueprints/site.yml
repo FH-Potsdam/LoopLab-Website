@@ -1,0 +1,119 @@
+blueprint: site
+tabs:
+  content:
+    sections:
+      globals:
+        fields:
+          headerItems:
+            type: pages
+            label: Navigation
+        type: fields
+      pages:
+        type: pages
+        templates:
+          - default
+          - research
+          - modules
+          # - publications
+          # - insights
+  about:
+    fields:
+      about_image:
+        label: Image
+        type: files
+        required: true
+        uploads: image
+        max: 1
+      about_sectionlabel:
+        type: text
+        required: true
+        label: Section Label
+        help: The line above the headline
+      about_headline:
+        label: Headline
+        type: textarea
+        size: tiny
+        required: true
+        buttons:
+          - bold
+          - italic
+      about_description:
+        label: Description
+        type: textarea
+        required: true
+        buttons:
+          - bold
+          - italic
+      about_buttonLabel:
+        label: Button Label
+        type: text
+        required: true
+      about_buttonLink:
+        label: Page Link
+        type: link
+        required: true
+  footer:
+    sections:
+      main:
+        fields:
+          headline:
+            type: text
+          body:
+            buttons: false
+            label: Footer Body Text
+            type: textarea
+          line-one:
+            type: line
+          navigation:
+            type: structure
+            fields:
+              label:
+                type: text
+                required: true
+              link:
+                type: link
+                required: true
+          kontakt:
+            type: structure
+            fields:
+              label:
+                type: text
+                required: true
+              link:
+                type: link
+                required: true
+          newsletter:
+            buttons: false
+            label: Newsletter Beschreibungstext
+            type: textarea
+          line-two:
+            type: line
+          funding:
+            type: files
+            uploads: images
+        type: fields
+      footer:
+        fields:
+          line-three:
+            type: line
+          logos:
+            fields:
+              logo:
+                multiple: false
+                required: true
+                type: files
+                uploads: image
+              link:
+                required: true
+                type: link
+            type: structure
+
+          credits:
+            buttons:
+              - link
+              - italic
+            label: Credit/ Copyright Text
+            type: textarea
+        type: fields
+  seo: seo/site
+title: Site

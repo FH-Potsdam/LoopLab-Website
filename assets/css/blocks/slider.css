@@ -1,0 +1,116 @@
+section.slider {
+  padding: var(--vertical-margin-v-margin-desktop-m)
+    var(--horizontal-margin-h-margin-desktop-XS)
+    var(--vertical-margin-v-margin-desktop-l);
+
+  @media (max-width: 768px) {
+    padding: var(--vertical-margin-v-margin-desktop-m) 0;
+  }
+}
+
+.slider {
+  .slide-track {
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+    grid-column: 2 / -1;
+    -ms-overflow-style: none; /* Internet Explorer 10+ */
+    scrollbar-width: none; /* Firefox, Safari 18.2+, Chromium 121+ */
+
+    .cards {
+      display: grid;
+      padding-right: 100%;
+      gap: var(--spacing-spacing-3xs);
+      grid-auto-columns: minmax(0, 1fr);
+      min-width: max-content;
+
+      > * {
+        scroll-snap-align: start;
+        grid-row: 1;
+      }
+    }
+  }
+
+  .slider-controls {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-spacing-3xs);
+    padding-top: var(--spacing-spacing-xs);
+    grid-column: 2 / main-end;
+
+    @media (max-width: 768px) {
+      padding-bottom: var(--vertical-margin-v-margin-mobile-l);
+    }
+  }
+
+  .slider-dots {
+    display: none;
+    align-items: center;
+    gap: 7px;
+
+    .slider-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--interactive-disabled);
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+
+      .slider-controls.onDark & {
+        background: var(--interactive-disabled-invert);
+      }
+
+      .slider-controls:not(.onDark) &.is-active {
+        width: 32px;
+        background: var(--interactive-default);
+      }
+      .slider-controls.onDark &.is-active {
+        width: 32px;
+        background: var(--interactive-default-invert);
+      }
+    }
+  }
+
+  .slider-counter {
+    margin-left: auto;
+    font-family: var(--font-family-secondary, "FHP Sun", sans-serif);
+    font-size: 18px;
+    line-height: 1.35;
+    color: var(--interactive-default);
+
+    .onDark & {
+      color: var(--interactive-default-invert);
+    }
+
+    b {
+      font-weight: 700;
+    }
+  }
+
+  .js-slider-prev .icon svg {
+    transform: rotate(180deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .slider {
+    .slider-controls {
+      padding: var(--spacing-spacing-xs) 0;
+    }
+
+    .js-slider-prev,
+    .js-slider-next {
+      display: none;
+    }
+
+    .slider-dots {
+      display: flex;
+    }
+
+    .slider-counter {
+      font-size: 16px;
+
+      span {
+        opacity: 0.6;
+      }
+    }
+  }
+}

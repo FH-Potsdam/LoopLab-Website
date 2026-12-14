@@ -1,0 +1,64 @@
+blueprint: field
+
+type: structure
+max: 4
+fields:
+  headline-Desktop:
+    label: Desktop
+    type: headline
+  horizontal:
+    options:
+      - value: left
+        text: Left
+        icon: angle-left
+      - value: right
+        text: Right
+        icon: angle-right
+    required: true
+    type: toggles
+    width: 1/2
+  vertical:
+    options:
+      - value: top
+        text: Top
+        icon: angle-up
+      - value: bottom
+        text: Bottom
+        icon: angle-down
+    required: true
+    type: toggles
+    width: 1/2
+  divider:
+    type: line
+  headline-mobile:
+    label: Mobile
+    type: headline
+  show-mobile:
+    default: false
+    type: toggle
+  horizontal-mobile:
+    options:
+      - value: left
+        text: Left
+        icon: angle-left
+      - value: right
+        text: Right
+        icon: angle-right
+    required: true
+    type: toggles
+    width: 1/2
+    when:
+      show-mobile: true
+  vertical-mobile:
+    options:
+      - value: top
+        text: Top
+        icon: angle-up
+      - value: bottom
+        text: Bottom
+        icon: angle-down
+    required: true
+    type: toggles
+    width: 1/2
+    when:
+      show-mobile: true

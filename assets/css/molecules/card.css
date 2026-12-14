@@ -1,0 +1,102 @@
+.card {
+  background-color: var(--surface-surface-secondary-1);
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  max-width: 334px;
+
+  .card-image {
+    position: relative;
+
+    img {
+      width: 100%;
+      object-fit: cover;
+      aspect-ratio: 1/1;
+    }
+
+    .card-tag {
+      display: flex;
+      align-items: center;
+      background: var(--surface-surface-primary);
+      color: var(--text-text-secondary);
+      height: 1.75rem;
+      padding: 0 var(--spacing-spacing-2xs);
+      position: absolute;
+      bottom: 1rem;
+      left: 1.5rem;
+    }
+  }
+
+  .card-content {
+    display: flex;
+    flex-direction: column;
+    color: var(--text-text-primary);
+
+    h3 {
+      font-size: var(--title-card);
+      hyphens: auto;
+      text-wrap: balance;
+    }
+
+    .location-link-container {
+      display: flex;
+      width: 100%;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      overflow: hidden;
+      flex-grow:;
+      row-gap: 0.5rem;
+
+      a,
+      p {
+        display: flex;
+        align-content: center;
+        justify-content: center;
+        gap: var(--spacing-spacing-3xs);
+        color: var(--text-text-primary);
+        font-weight: 600;
+      }
+
+      a {
+        text-decoration: underline;
+        text-decoration-style: dotted;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 4px;
+        min-width: fit-content;
+      }
+    }
+  }
+}
+
+.card.partner {
+  .card-content {
+    padding: var(--spacing-spacing-s);
+    gap: var(--spacing-spacing-sm);
+    justify-content: space-between;
+    height: 100%;
+  }
+
+  .card-image {
+    height: 100%;
+    img {
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      height: 100%;
+    }
+  }
+}
+
+.card.page-link {
+  .card-content {
+    padding: var(--spacing-spacing-s) var(--spacing-spacing-s)
+      var(--spacing-spacing-xs) var(--spacing-spacing-s);
+    gap: var(--spacing-spacing-2xs);
+
+    img {
+      aspect-ratio: 4/3;
+    }
+  }
+}

@@ -1,0 +1,45 @@
+blueprint: block
+icon: block-hero
+name: Default Stage
+label: '{{headline}}'
+tabs:
+  content:
+    fields:
+      backgroundColor:
+        default: '#D3EEFB'
+        label: Backgroundcolor
+        mode: options
+        options:
+          '#073B35': 'Green'
+          '#D3EEFB': 'Blue'
+          '#F5F1EC': 'Beige'
+          '#FFFFFF': 'White'
+        required: true
+        type: color
+      linklabel:
+        type: text
+        label: Back Link Label
+        width: 1/2
+        required: true
+      link:
+        type: link
+        label: Back Link Destination
+        width: 1/2
+        required: true
+      headline:
+        label: Headline
+        type: textarea
+        size: tiny
+        buttons:
+          - italic
+        required: true
+        width: 1/2
+      description:
+        label: Description
+        type: textarea
+        buttons:
+          - italic
+        required: true
+        width: 1/2
+      pixels: fields/pixels
+wysiwyg: true

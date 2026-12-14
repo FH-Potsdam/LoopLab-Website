@@ -1,0 +1,34 @@
+blueprint: page
+options:
+  extends: permissions/default
+  delete: true
+  preview: true
+  duplicate: false
+  changeStatus: true
+  changeSlug: true
+  move: false
+tabs:
+  content:
+    sections:
+      fields:
+        type: fields
+        fields:
+          pageDescriptionModules:
+            label: About this template
+            type: info
+            text: A overview for all Modules (should only get created once). There you can create new modules.
+          topics:
+            type: entries
+            field: text
+          blocks: fields/page-blocks
+      modules:
+        type: pages
+        template: module
+  headerAndFooter: tabs/header-and-footer
+  seo: seo/page
+title: Module Page
+create:
+  fields:
+    - pageDescriptionModules
+  redirect: false
+  status: listed

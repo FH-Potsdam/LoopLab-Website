@@ -1,0 +1,33 @@
+blueprint: page
+tabs:
+  content:
+    columns:
+      main:
+        sections:
+          fields:
+            fields:
+              title:
+                label: Headline
+                required: true
+                type: text
+              people:
+                type: entries
+                field: text
+                required: true
+                min: 1
+            type: fields
+        width: 2/3
+      sidebar:
+        sections:
+          metafields:
+            type: fields
+            fields:
+              date:
+                required: true
+                type: date
+              url:
+                required: true
+                type: link
+        width: 1/3
+  seo: seo/page
+title: Insight

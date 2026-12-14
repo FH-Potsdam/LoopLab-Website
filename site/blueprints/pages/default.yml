@@ -1,0 +1,18 @@
+blueprint: page
+tabs:
+  content:
+    fields:
+      blocks: fields/page-blocks
+      pageDescriptionDefault:
+        label: About this template
+        type: info
+        text: 
+          This is the default page template. It is used for all pages that do not have a specific template assigned to them (e.g. Landing, About & Impressum).
+  headerAndFooter: tabs/header-and-footer
+  seo: seo/page
+title: Default Page
+create:
+  fields:
+    - pageDescriptionDefault
+  redirect: false
+  status: listed

@@ -1,0 +1,54 @@
+blueprint: block
+icon: card-image
+name: Image
+label: '{{headline}}'
+tabs:
+  content:
+    fields:
+      backgroundColor: fields/backgroundColor
+      image:
+        label: Image
+        type: files
+        max: 1
+      imagePosition:
+        label: Image position
+        type: toggles
+        options:
+          - value: left
+            text: Left
+            icon: text-left
+          - value: right
+            text: Right
+            icon: text-right
+        default: left
+      sectionLabel:
+        label: Section label
+        type: text
+      headline:
+        label: Headline
+        type: textarea
+        buttons:
+          - bold
+          - italic
+      description:
+        label: Description
+        type: textarea
+        buttons:
+          - bold
+          - italic
+      toggleButton:
+        label: Show button
+        text:
+          - 'no'
+          - 'yes'
+        type: toggle
+      buttonLabel:
+        label: Button label
+        type: text
+        when:
+          toggleButton: true
+      buttonLink:
+        label: Page link
+        type: link
+        when:
+          toggleButton: true

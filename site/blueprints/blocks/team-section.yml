@@ -1,0 +1,40 @@
+blueprint: block
+icon: team-section
+label: '{{headline}}'
+name: Team Section
+tabs:
+  content:
+    fields:
+      sectionLabel:
+        label: Section label
+        type: text
+        required: true
+      headline:
+        type: text
+        required: true
+      text:
+        buttons: false
+        label: Text
+        type: textarea
+      team:
+        fields:
+          name:
+            required: true
+            type: text
+          role:
+            required: true
+            type: text
+          email:
+            required: true
+            type: email
+          image:
+            multiple: false
+            required: true
+            type: files
+            uploads: image
+          description:
+            buttons: false
+            required: true
+            type: textarea
+        type: structure
+wysiwyg: true

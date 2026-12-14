@@ -1,0 +1,312 @@
+@keyframes animate-in {
+  from {
+    translate: 0 -88px;
+  }
+  to {
+    translate: 0 0;
+  }
+}
+@keyframes animate-out {
+  from {
+    translate: 0 0;
+  }
+  to {
+    translate: 0 -88px;
+  }
+}
+
+header.site-nav-wrapper {
+  position: relative;
+  z-index: 1000;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+
+  @media (max-width: 1439px) {
+  }
+
+  @media (max-width: 768px) {
+    margin: 0;
+    max-height: 3.5rem;
+    padding: var(--spacing-spacing-3xs) 0;
+    height: 100%;
+    box-sizing: content-box;
+
+    &.detatched {
+      position: sticky;
+      top: 0;
+      background-color: var(--background-background-primary) !important;
+      color: var(--text-text-primary) !important;
+
+      animation: animate-in 0.1s forwards;
+
+      &.hidden {
+        animation: animate-out 0.1s forwards;
+      }
+    }
+  }
+
+  &.onDark:not(.detatched) {
+    color: var(--text-text-primary-invert);
+  }
+
+  &.green {
+    background-color: var(--background-background-primary-invert);
+  }
+
+  &.blue {
+    background-color: var(--background-background-secondary-1);
+  }
+
+  &.beige {
+    background-color: var(--background-background-secondary-2);
+  }
+
+  &.white {
+    background-color: var(--background-background-primary);
+  }
+
+  .site-nav {
+    position: relative;
+    color: var(--text-text-primary);
+    padding: 1rem 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1002;
+    max-width: 1304px;
+    width: 100%;
+
+    @media (max-width: 1439px) {
+      padding-inline: 1.5rem;
+    }
+
+    @media (max-width: 768px) {
+      top: 0;
+      left: 0;
+      width: 100%;
+      flex-direction: column;
+      margin: 0;
+      padding: 0;
+      padding-inline: 0;
+      justify-content: flex-start;
+      height: 100%;
+    }
+
+    .logo-hamburger-wrapper {
+      height: 2.5rem;
+
+      @media (max-width: 768px) {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 var(--spacing-spacing-xs) 0 var(--spacing-spacing-s);
+        height: auto;
+      }
+
+      .logo {
+        display: flex;
+        cursor: pointer;
+        color: var(--text-text-primary);
+
+        .onDark:not(.detatched) & {
+          color: var(--text-text-primary-invert);
+        }
+      }
+
+      .hamburger {
+        display: none;
+        color: var(--text-text-primary);
+
+        .onDark:not(.detatched) & {
+          color: var(--text-text-primary-invert);
+        }
+
+        @media (max-width: 768px) {
+          display: inline-block;
+          align-items: center;
+          justify-content: center;
+          padding: 0;
+          border: 0;
+          width: 3rem;
+          height: 3rem;
+          background: transparent;
+          color: inherit;
+          cursor: pointer;
+        }
+
+        .hamburger-icon-close {
+          span {
+            height: 24px;
+          }
+        }
+      }
+
+      .logo:hover {
+        background: transparent;
+      }
+    }
+
+    ul {
+      display: flex;
+      flex-direction: row;
+      gap: 0.25rem;
+      align-items: center;
+      justify-content: center;
+      list-style-type: none;
+
+      @media (max-width: 768px) {
+        display: none;
+      }
+
+      li {
+        @media (max-width: 768px) {
+          width: 100%;
+        }
+
+        a {
+          padding: 0.9rem 0.75rem;
+          height: 3rem;
+          color: var(--text-text-primary);
+          text-decoration-style: dotted;
+          text-decoration-color: transparent;
+          text-underline-offset: 4px;
+          text-decoration-thickness: 2px;
+          text-decoration-style: dotted;
+
+          font-family: "FHP Sun", sans-serif;
+          transition: all 0.2s ease;
+
+          .onDark & {
+            color: var(--text-text-primary-invert);
+          }
+
+          &:hover {
+            background: var(--interactive-hover-secondary);
+            text-decoration: underline;
+            text-decoration-style: dotted;
+            text-underline-offset: 4px;
+            text-decoration-thickness: 2px;
+
+            .onDark & {
+              background: var(--interactive-hover-invert-secondary);
+            }
+          }
+
+          &:active {
+            text-decoration: underline;
+            text-decoration-style: dotted;
+            text-underline-offset: 4px;
+            text-decoration-thickness: 2px;
+          }
+
+          .arrow-icon {
+            display: none;
+          }
+
+          &.active {
+            text-decoration: underline;
+            text-decoration-style: dotted;
+            text-underline-offset: 4px;
+            text-decoration-thickness: 2px;
+          }
+        }
+      }
+    }
+
+    dialog#mobile-navigation {
+      display: none;
+
+      @media (max-width: 768px) {
+        display: revert;
+        border: none;
+        padding: 0;
+        margin: 0;
+        background: transparent;
+        inset: 0;
+        width: 100svw;
+        height: 100svh;
+        max-width: 100svw;
+        max-height: 100svh;
+        pointer-events: none;
+
+        &::backdrop {
+          background: var(--overlay-overlay-80);
+        }
+
+        .logo-hamburger-wrapper {
+          width: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: var(--spacing-spacing-3xs) var(--spacing-spacing-xs)
+            var(--spacing-spacing-3xs) var(--spacing-spacing-s);
+          height: auto;
+          background: var(--surface-surface-primary);
+          position: relative;
+          z-index: 1;
+
+          .hamburger {
+            display: inline-block;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+            border: 0;
+            width: 3rem;
+            height: 3rem;
+            background: transparent;
+            color: inherit;
+            cursor: pointer;
+          }
+
+          a {
+            color: var(--text-text-primary) !important;
+          }
+        }
+
+        ul {
+          display: flex;
+          flex-direction: column;
+          gap: 0.25rem;
+          width: 100%;
+          padding: 0.25rem;
+          background: var(--background-background-primary-invert);
+          flex: 1;
+          pointer-events: all;
+
+          li {
+            width: 100%;
+
+            a {
+              color: var(--text-text-primary-invert);
+              background: var(--surface-surface-primary-brand);
+              width: 100%;
+              text-align: center;
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+              height: 4rem;
+              padding: 0 2rem 0 1.25rem;
+
+              &:hover {
+                text-decoration-color: var(--text-text-primary-invert);
+                background: var(--surface-surface-primary-brand);
+                text-underline-offset: 5px;
+              }
+
+              &:active {
+                text-decoration-color: var(--text-text-primary-invert);
+                text-underline-offset: 5px;
+              }
+              .arrow-icon {
+                display: flex;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

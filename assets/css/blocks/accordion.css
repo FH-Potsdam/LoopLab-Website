@@ -1,0 +1,329 @@
+.accordion-section {
+  width: 100%;
+  padding: 0;
+  padding: var(--spacing-spacing-sm) 0 var(--spacing-spacing-lg);
+  background: var(--background-background-secondary-2);
+
+  @media (max-width: 768px) {
+    padding: var(--spacing-spacing-s) 0 var(--spacing-spacing-sm);
+  }
+
+  .accordion-legend {
+    grid-column: main-start / main-end;
+    display: grid;
+    grid-template-columns: subgrid;
+    padding-bottom: 16px;
+    font-family: var(--font-family-secondary);
+    font-size: var(--global--label);
+    color: var(--text-text-tertiary);
+    line-height: 1.2;
+
+    .legend-col-left {
+      grid-column: 1 / span 6;
+
+      @media (max-width: 1145px) {
+        grid-column: 1 / span 5;
+      }
+    }
+
+    .legend-col-center {
+      grid-column: 7 / span 2;
+
+      @media (max-width: 1145px) {
+        grid-column: 6 / span 2;
+      }
+
+      @media (max-width: 768px) {
+        grid-column: 1 / -1;
+      }
+    }
+
+    .legend-col-right {
+      grid-column: 10 / span 3;
+      hyphens: auto;
+
+      @media (max-width: 1145px) {
+        grid-column: 8 / span 1;
+      }
+    }
+
+    @media (max-width: 768px) {
+      *:not(.legend-col-center) {
+        display: none;
+      }
+    }
+  }
+
+  .accordion-list {
+    grid-column: 1 /-1;
+    display: grid;
+    grid-template-columns: subgrid;
+
+    .accordion-item {
+      grid-column: main-start / main-end;
+      border-bottom: 1px solid var(--stroke-stroke-light);
+      width: 100%;
+
+      @media (max-width: 768px) {
+        grid-column: 1 / -1;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .accordion-header {
+        display: grid;
+        grid-template-columns:
+          [main-start] var(--column-template)
+          [main-end];
+        gap: 1rem;
+        list-style: none;
+        cursor: pointer;
+        min-height: 80px;
+        align-items: center;
+        padding: var(--spacing-spacing-2xs) 0;
+
+        @media (max-width: 768px) {
+          padding: var(--spacing-spacing-s)
+            calc(var(--horizontal-margin-hz-margin-mobile-XS) + 1rem);
+        }
+
+        &::-webkit-details-marker {
+          display: none;
+        }
+
+        .accordion-header-col-left {
+          grid-column: 1 / span 6;
+          display: flex;
+          align-items: center;
+          gap: var(--spacing-spacing-xs);
+
+          @media (max-width: 1145px) {
+            grid-column: 1 / span 5;
+          }
+
+          @media (max-width: 768px) {
+            grid-column: 1 / span 4;
+            width: 100%;
+          }
+
+          .accordion-icon {
+            width: 24px;
+            height: 24px;
+            transition: transform 0.3s ease;
+            transform: rotate(0deg);
+          }
+
+          .accordion-title {
+            font-family: var(--font-family-primary);
+            font-size: 24px;
+            color: var(--text-text-primary);
+            font-weight: 400;
+            margin: 0;
+          }
+        }
+
+        .accordion-header-col-center {
+          grid-column: 7 / span 2;
+          display: flex;
+          align-items: center;
+          gap: var(--spacing-spacing-3xs);
+
+          @media (max-width: 1145px) {
+            grid-column: 6 / span 2;
+          }
+          @media (max-width: 768px) {
+            padding-left: 40px;
+            grid-column: 1 / span 3;
+            grid-row: 2;
+          }
+        }
+
+        .accordion-header-col-right {
+          grid-column: 10 / span 3;
+          display: flex;
+          align-items: center;
+
+          @media (max-width: 1145px) {
+            grid-column: 8;
+          }
+          @media (max-width: 768px) {
+            grid-column: 4 / span 1;
+            grid-row: 2;
+          }
+
+          .accordion-duration {
+            font-family: var(--font-family-secondary);
+            font-size: 14px;
+
+            .duration-prefix {
+              font-weight: 600;
+            }
+
+            .duration-value {
+              font-weight: 600;
+            }
+
+            .duration-suffix {
+              color: var(--text-text-tertiary);
+            }
+          }
+        }
+      }
+
+      &[open] .accordion-header .accordion-header-col-left .accordion-icon {
+        transform: rotate(90deg);
+      }
+
+      .accordion-content {
+        display: grid;
+        /*grid-template-columns: repeat(12, 1fr);*/
+        grid-template-columns:
+          [main-start] var(--column-template)
+          [main-end];
+        gap: 1rem;
+        background-color: var(--surface-surface-primary);
+
+        @media (max-width: 1145px) {
+        }
+
+        @media (max-width: 768px) {
+          grid-template-columns:
+            [left-start] var(--gutter) [main-start] var(--column-template)
+            [main-end] var(--gutter) [right-end];
+        }
+
+        .accordion-content-text {
+          grid-column: 1 / span 6;
+          padding: 32px 0 24px 24px;
+          display: flex;
+          flex-direction: column;
+          gap: 32px;
+          @media (max-width: 1145px) {
+            grid-column: 1 / span 4;
+          }
+
+          .accordion-description {
+            font-size: 18px;
+            line-height: 1.35;
+            color: var(--text-text-primary);
+            max-width: 100%;
+          }
+
+          .accordion-downloads {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+
+            .downloads-title {
+              font-family: "FHP Sun", sans-serif;
+              font-weight: 600;
+              font-size: 18px;
+              margin: 0;
+            }
+
+            .downloads-list {
+              list-style: none;
+              display: flex;
+              flex-direction: column;
+              gap: 4px;
+              padding: 0;
+
+              .download-link {
+                display: flex;
+                align-items: center;
+                gap: 4px;
+                text-decoration: none;
+                color: var(--text-text-primary);
+
+                .download-name {
+                  font-family: var(--font-family-secondary);
+                  font-weight: 600;
+                  font-size: var(--global--link---bold);
+                  position: relative;
+                  text-decoration: underline;
+                  text-decoration: underline;
+                  text-decoration-style: dotted;
+                  text-decoration-thickness: 2px;
+                  text-underline-offset: 4px;
+                }
+
+                .download-size {
+                  font-size: var(--global--link---bold);
+                  color: var(--text-text-tertiary);
+                }
+              }
+            }
+          }
+        }
+
+        .accordion-images {
+          grid-column: 8 / span 5;
+          padding: 24px 24px 24px 0;
+
+          @media (max-width: 1145px) {
+            grid-column: 6 / span 3;
+          }
+
+          @media (max-width: 768px) {
+            grid-column: 1 / -1;
+          }
+
+          figure {
+            aspect-ratio: 4/3;
+
+            img,
+            picture {
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+            }
+          }
+
+          .slider {
+            .slide-track {
+              .cards {
+                display: flex;
+                min-width: 0;
+                padding-right: 0;
+                gap: 0;
+
+                > * {
+                  flex: 0 0 100%;
+                  min-width: 0;
+                  scroll-snap-align: start;
+                }
+              }
+            }
+            .slider-controls {
+              /*
+              TODO: Needs to be reversed, needs more that row-reverse
+              though, as buttons would be flipped and pagination has a `margin-left: auto;`
+              */
+              /*flex-direction: row-reverse;*/
+            }
+          }
+        }
+
+        @media (max-width: 768px) {
+          .accordion-content-text {
+            grid-column: main-start / main-end;
+            padding: 24px 0;
+          }
+
+          .accordion-images {
+            grid-column: main-start / main-end;
+            padding: 0 0 24px;
+          }
+        }
+      }
+
+      @media (max-width: 768px) {
+        .accordion-header-col-left,
+        .accordion-header-col-center,
+        .accordion-header-col-right {
+          grid-column: main-start / main-end;
+        }
+      }
+    }
+  }
+}

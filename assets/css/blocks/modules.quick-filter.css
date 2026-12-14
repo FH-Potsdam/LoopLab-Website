@@ -1,0 +1,10 @@
+section.modules-quick-filter {
+  padding: var(--vertical-margin-v-margin-desktop-m) 0;
+  div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 0 auto;
+    grid-column: main-start / main-end;
+  }
+}

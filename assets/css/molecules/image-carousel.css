@@ -1,0 +1,32 @@
+.grid .fluid-marquee {
+  --width: calc(100% + 2 * var(--padding));
+  --padding: calc(100vw - 1440px / 2);
+  @media (max-width: 1145px) {
+    --padding: 1.5rem;
+  }
+
+  @media (max-width: 768px) {
+    --padding: 0rem;
+  }
+
+  grid-column: 1 / -1;
+  width: var(--width);
+  min-width: var(--width);
+  max-width: var(--width);
+  margin: var(--spacing-spacing-2xl) calc(var(--padding) * -1) 0
+    calc(var(--padding) * -1);
+
+  .fluid-marquee-item {
+    width: clamp(220px, 28vw, 314px);
+    max-inline-size: inherit;
+    object-fit: cover;
+
+    &.ratio-4-3 {
+      aspect-ratio: 4 / 3;
+    }
+
+    &.ratio-1-1 {
+      aspect-ratio: 1 / 1;
+    }
+  }
+}

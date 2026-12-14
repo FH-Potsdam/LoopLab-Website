@@ -1,0 +1,64 @@
+blueprint: page
+tabs:
+  content:
+    columns:
+      main:
+        sections:
+          fields:
+            fields:
+              tag:
+                type: text
+              topics:
+                type: tags
+                label: Topic
+                help: More topics can be added in the parent page
+                options:
+                  type: query
+                  query: site.index.filterBy('intendedTemplate', 'in', ['modules']).first.topics.toEntries
+              duration:
+                type: text
+                label: Dauer
+              headline:
+                required: true
+                type: text
+                label: Headline
+              description:
+                required: true
+                type: textarea
+                label: Beschreibung
+              showAnchor:
+                label: Show Anchor Link
+                type: toggle
+                help: This creates a secondary button. A click on which scrolls the user to a selected block
+              anchorLabel:
+                type: text
+                required: true
+                width: 1/2
+                when:
+                  showAnchor: true
+              anchor:
+                type: select
+                label: Anchor
+                required: true
+                width: 1/2
+                when:
+                  showAnchor: true
+                options:
+                  type: query
+                  query: page.blocks.toBlocks
+                  value: '{{block.id}}'
+                  text: '{{block.headline}} ({{block.type}})'
+              titleImage:
+                type: files
+                label: Title Image
+                multiple: true
+              blocks: fields/page-blocks
+            type: fields
+        width: 2/3
+      sidebar:
+        sections:
+          files:
+            type: files
+        width: 1/3
+  seo: seo/page
+title: Module

@@ -1,0 +1,27 @@
+blueprint: block
+icon: columns-with-icons
+name: Columns with Icons
+tabs:
+  content:
+    fields:
+      fact:
+        fields:
+          title:
+            label: Title
+            required: true
+            type: text
+          icon:
+            label: Icon
+            multiple: false
+            required: true
+            type: files
+            uploads: image
+          description:
+            buttons:
+              - bold
+              - italic
+            label: Description
+            required: true
+            type: textarea
+        label: Facts
+        type: structure

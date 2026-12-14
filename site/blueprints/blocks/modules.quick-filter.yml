@@ -1,0 +1,12 @@
+blueprint: block
+icon: modules-slider
+name: Modules Quick Filter
+label: '{{headline}}'
+tabs:
+  content:
+    fields:
+      backgroundColor: fields/backgroundColor
+      help:
+        type: info
+        text: The topics themselfs can’t be set in this block. That is done in the Modules page.
+      pixels: fields/pixels

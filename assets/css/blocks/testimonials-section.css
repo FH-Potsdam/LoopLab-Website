@@ -1,0 +1,122 @@
+section.testimonials-section {
+  background: var(--background-background-secondary-2);
+  position: relative;
+  padding-bottom: var(--spacing-spacing-sm);
+
+  .sticky {
+    height: 100svh;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    grid-column: 6 / span 4;
+    grid-row: 1;
+
+    @media (max-width: 1145px) {
+      grid-column: 4 / span 4;
+    }
+
+    @media (max-width: 768px) {
+      grid-column: main-start / main-end;
+    }
+
+    .h2 {
+      width: 100%;
+    }
+
+    svg {
+      position: absolute;
+      width: 142px;
+      z-index: -1;
+    }
+  }
+
+  .testimonials {
+    display: contents;
+
+    @media (max-width: 1145px) {
+      display: block;
+      column-count: 2;
+      column-gap: var(--spacing-spacing-3xs);
+      grid-column: main-start / main-end;
+      grid-row: 1;
+      padding-top: 75svh;
+      z-index: 1;
+    }
+
+    @media (max-width: 768px) {
+      column-count: 1;
+    }
+
+    .column-0 {
+      grid-column: main-start / span 4;
+      grid-row: 1;
+      margin-top: min(40svh, 400px);
+    }
+
+    .column-1 {
+      grid-column: 6 / span 4;
+      grid-row: 1;
+      margin-top: min(5svh, 50px);
+    }
+
+    .column-2 {
+      grid-column: 10 / span 4;
+      grid-row: 1;
+      margin-top: min(80svh, 600px);
+    }
+
+    & > * {
+      display: flex;
+      flex-direction: column;
+      gap: 40vh;
+
+      @media (max-width: 1145px) {
+        display: contents;
+      }
+
+      div.testimonial {
+        background: var(--surface-surface-primary);
+        padding: var(--spacing-spacing-s);
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-spacing-xs);
+        z-index: 10;
+
+        @media (max-width: 1145px) {
+          margin-bottom: var(--spacing-spacing-3xs);
+          break-inside: avoid;
+        }
+
+        hr {
+          border: none;
+          height: 1px;
+          background: var(--color-grey-70);
+        }
+
+        .author {
+          display: flex;
+          gap: 1rem;
+          justify-content: space-between;
+
+          .author-text {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-spacing-4xs);
+            padding-top: var(--spacing-spacing-3xs);
+
+            .school,
+            .testimonee {
+              font-size: var(--global--label);
+              line-height: 1.2;
+            }
+            .school {
+              font-weight: bold;
+            }
+          }
+        }
+      }
+    }
+  }
+}

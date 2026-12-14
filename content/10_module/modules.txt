@@ -1,0 +1,90 @@
+Title: Module
+
+----
+
+Topics:
+
+- Schönheit
+- Deepfakes
+- 'KI & Schönheit'
+- Modifying Memories
+
+----
+
+Blocks: [{"content":{"backgroundcolor":"#073b35","sectionlabel":"","headline":"Einblicke in das Modul","description":"Wie sieht die Arbeit mit den Materialien im Unterricht aus? Die folgenden Eindrücke zeigen Beispiele aus den Lernphasen der Schüler*innen und ausgewählte Ergebnisse aus dem Modul.","images":[{"image":["file://jbr5c2gflylzzamo"],"caption":"gsd"},{"image":["file://jbr5c2gflylzzamo"],"caption":"gsd 2"}],"pixels":[]},"id":"ab3e97de-f9a9-4600-a1ee-eb8c2d1021f9","isHidden":false,"type":"content.image-slider"},{"content":{"backgroundcolor":"#073b35","linklabel":"Zurück zur Übersicht","link":"page://idwqidrpemeiup6x","headline":"Lernen durch *Gestalten*","description":"Alle Bildungsinhalte von looplab sind kostenfrei verfügbar und beruhen auf aktuellen Forschungsergebnissen der Fachhochschule Potsdam.","pixels":[]},"id":"b37dcaf0-6441-4dd2-bea8-b88dfc8994e6","isHidden":false,"type":"stages.stage-default"},{"content":{"sectionlabel":"Unser Phasenmodell","headline":"Lernen als iterativer Gestaltungs- und Reflexionsprozess","steps":[]},"id":"db079ee6-7cd6-4221-9fc0-7a9fcb59df15","isHidden":false,"type":"design-reflection-process"},{"content":{"backgroundcolor":"#d3eefb","sectionlabel":"Themenfokus","headline":"Themen, die *bewegen*.","description":"Die Module von looplab widmen sich dem Thema KI in den Feldern Gesellschaft & Realität, Soziale Beziehungen, Wirtschaft sowie Demokratie. Inhalte aus den Bereichen Ethik und Umwelt werden übergreifend berücksichtigt. Die Module sind projektbasiert und fächerübergreifend angelegt. Sie können flexibel an die eigenen Bedarfe angepasst werden.","togglelink":"false","linklabel":"","link":"","togglebutton":"false","buttonlabel":"","buttonlink":"","pixels":[]},"id":"d9fc2d20-eb67-4c28-9de4-10f1dbc9ef5d","isHidden":false,"type":"content-centered"},{"content":{"backgroundcolor":"#d3eefb","pixels":[]},"id":"829b927a-ec8b-4e52-90fc-b57881ae52ff","isHidden":false,"type":"modules.quick-filter"},{"content":{"backgroundcolor":"#d3eefb"},"id":"de963b31-d250-44c5-9dcd-2573c9e092f5","isHidden":false,"type":"modules.list"},{"content":{"backgroundcolor":"#ffffff","sectionlabel":"Publikationen","headline":"Neueste Einblicke in die Forschung","description":"Erfahre, wie wir Lernmaterialien und Projekte wissenschaftlich begleiten, welche Erkenntnisse aus Bildungs- und Designforschung gewonnen werden und wie diese in den Unterricht einfließen.","togglelink":"true","linklabel":"Mehr zur Forschung","link":"page://zuyqffzj8evvfrge","togglebutton":"false","buttonlabel":"","buttonlink":"","pixels":[]},"id":"28969024-f8dd-4db9-9166-0f2a0641b0e6","isHidden":false,"type":"content-centered"},{"content":{"backgroundcolor":"#ffffff","featuredresearch":["page://wdl5bmxsclppsezw","page://aj2zvbltitvuocyd","page://u5tlepm8xdazruyy"],"pixels":[]},"id":"58d82666-b0aa-4888-b750-f645fc17dec9","isHidden":false,"type":"research.research-teaser"},{"content":[],"id":"3da81394-8c8f-47b4-b1ac-9e2687301491","isHidden":false,"type":"about"}]
+
+----
+
+Headertype: false
+
+----
+
+Headercolor: #d3eefb
+
+----
+
+Footercolor: #ffffff
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: 7kki1lt3ylrlnrbc

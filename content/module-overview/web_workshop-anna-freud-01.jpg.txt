@@ -1,0 +1,13 @@
+Alt: this is alt
+
+----
+
+Copyright: Foto: Erik Weiss
+
+----
+
+Uuid: n9ze8u5liie8anbr
+
+----
+
+Template: image

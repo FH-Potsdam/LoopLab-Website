@@ -1,0 +1,113 @@
+Title: Warum noch lernen, wenn KI alles löst? Warum noch lernen, wenn KI alles löst? Copy Copy Copy
+
+----
+
+Description: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.
+
+----
+
+Content: [{"content":{"text":"<h2>Hier steht eine Headline H2 den Inhalt des Beitrags näher beschreibt</h2><p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.</p><blockquote><p>„Dies ist ein Beispiel-Zitat, das eine zentrale Aussage innerhalb des Textes hervorhebt.”</p></blockquote><p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.</p><ul><li><p>Erstes Listenelement</p></li><li><p>Zweites Listenelement mit <a href=\"/@/page/idwqidrpemeiup6x\">Inline Link</a></p></li></ul>"},"id":"0d549b6f-1e97-4285-9ed4-1d1dce3dfb19","isHidden":false,"type":"text"}]
+
+----
+
+Togglelink: false
+
+----
+
+Linklabel: 
+
+----
+
+Link: 
+
+----
+
+Togglebutton: false
+
+----
+
+Buttonlabel: 
+
+----
+
+Buttonlink: 
+
+----
+
+Date: 2026-07-23
+
+----
+
+Readingduration: 3
+
+----
+
+Heroimage: 
+
+----
+
+Subtitle: KI in Schulen
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: jralvegyteybbvec

@@ -1,0 +1,32 @@
+blueprint: block
+icon: facts
+name: Facts
+label: '{{headline}}'
+tabs:
+  content:
+    fields:
+      backgroundColor: fields/backgroundColor
+      headline:
+        label: Headline
+        type: textarea
+      fact:
+        label: Facts
+        type: structure
+        fields:
+          title:
+            label: Title
+            type: text
+            required: true
+          illustration:
+            label: Illustration
+            multiple: false
+            required: true
+            type: files
+            uploads: image
+          description:
+            buttons:
+              - bold
+              - italic
+            label: Description
+            required: true
+            type: textarea

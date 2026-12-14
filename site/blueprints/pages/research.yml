@@ -1,0 +1,38 @@
+blueprint: page
+options:
+  extends: permissions/default
+  delete: true
+  preview: true
+  duplicate: false
+  changeStatus: true
+  changeSlug: true
+  move: false
+tabs:
+  content:
+    sections:
+      fields:
+        type: fields
+        fields:
+          blocks: fields/page-blocks
+          pageDescriptionResearch:
+            label: About this template
+            type: info
+            text: A overview for all research insights (should only get created once). There you can create new insights.
+      insights:
+        type: pages
+        template: insights
+        min: 1
+        max: 1
+      publications:
+        type: pages
+        template: publications
+        min: 1
+        max: 1
+  headerAndFooter: tabs/header-and-footer
+  seo: seo/page
+title: Research Page
+create:
+  fields:
+    - pageDescriptionResearch
+  redirect: false
+  status: listed

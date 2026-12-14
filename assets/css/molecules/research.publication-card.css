@@ -1,0 +1,97 @@
+section.research-publication-highlight .research-publication-card,
+.research-publication-card {
+  display: flex;
+  width: 100%;
+  grid-column: main-start / main-end;
+  background: var(--surface-surface-primary);
+  text-decoration: none;
+  color: inherit;
+  container-type: inline-size;
+
+  .content {
+    padding: var(--spacing-spacing-s);
+    display: flex;
+    gap: var(--spacing-spacing-s);
+    width: 100%;
+
+    @container (inline-size < 712px) {
+      gap: var(--spacing-spacing-xs);
+      flex-direction: column;
+    }
+
+    .headline {
+      display: flex;
+      gap: var(--spacing-spacing-sm);
+      flex-basis: 50%;
+      width: 100%;
+
+      @media screen and (max-width: 1145px) {
+        flex-direction: column;
+        gap: var(--spacing-spacing-3xs);
+      }
+
+      @container (inline-size < 712px) {
+        flex-direction: column;
+        gap: var(--spacing-spacing-3xs);
+      }
+
+      .year {
+        font-size: var(--global--label);
+        font-weight: bold;
+      }
+      .title {
+        font-size: var(--title-card);
+        font-family: var(--font-family-primary);
+        font-weight: 400;
+      }
+    }
+
+    .details {
+      display: flex;
+      gap: var(--spacing-spacing-sm);
+      width: 100%;
+      flex-basis: 50%;
+      align-items: start;
+
+      @media screen and (max-width: 1145px) {
+        align-items: end;
+      }
+
+      @container (inline-size < 712px) {
+        align-items: end;
+      }
+
+      .authors {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+
+        @container (inline-size < 712px) {
+          flex-direction: column;
+        }
+
+        & > p {
+          flex-basis: 50%;
+          font-size: var(--global--label);
+          color: var(--text-text-tertiary);
+
+          @container (inline-size < 712px) {
+            flex-basis: 100%;
+          }
+        }
+      }
+    }
+  }
+
+  figure {
+    height: 100%;
+    flex-basis: 40%;
+
+    picture,
+    img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+  }
+}

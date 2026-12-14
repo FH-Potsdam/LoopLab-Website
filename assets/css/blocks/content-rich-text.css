@@ -1,0 +1,159 @@
+section.content-rich-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-spacing-3xl);
+  padding: var(--spacing-spacing-lg) 0;
+
+  .content {
+    margin: 0 auto;
+    grid-column: main-start / main-end;
+    /*display: flex;*/
+    flex-direction: column;
+    /*gap: var(--spacing-spacing-3xl);*/
+    padding: var(--spacing-spacing-3xl) var(--spacing-spacing-xs);
+    max-width: 644px;
+
+    @media (max-width: 768px) {
+      padding: var(--vertical-margin-v-margin-mobile-l) 0;
+      gap: var(--spacing-spacing-md);
+    }
+
+    > div {
+      & > * {
+        margin-bottom: var(--spacing-spacing-sm);
+      }
+
+      figure {
+        margin: var(--spacing-spacing-xl) 0;
+      }
+    }
+
+    h2 {
+      font-size: var(--h2);
+      line-height: 1.2;
+      font-weight: 400;
+      color: var(--text-text-primary);
+      font-family: var(--font-family-primary);
+      margin-bottom: var(--spacing-spacing-ml);
+    }
+
+    h3 {
+      font-size: var(--h3);
+      line-height: 1.2;
+      font-weight: 400;
+      color: var(--text-text-primary);
+      font-family: var(--font-family-primary);
+      margin-bottom: var(--spacing-spacing-xs);
+      margin-top: 80px;
+    }
+
+    p {
+      font-size: var(--p2);
+      font-family: var(--font-family-secondary);
+      line-height: 1.35;
+      margin-bottom: var(--spacing-spacing-sm);
+    }
+
+    blockquote {
+      font-size: 1.5rem;
+      line-height: 1.2;
+      padding: var(--spacing-spacing-sm) var(--spacing-spacing-s);
+      color: var(--text-text-secondary);
+      margin-bottom: var(--spacing-spacing-sm);
+
+      p {
+        font-family: var(--font-family-primary);
+        text-align: center;
+        font-size: inherit;
+        margin-bottom: initial;
+      }
+    }
+
+    ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+
+      li {
+        position: relative;
+        margin-left: 1.25rem;
+        font-size: var(--global--label);
+        color: var(--text-text-primary);
+
+        p {
+          margin-bottom: 0;
+        }
+
+        &::after {
+          content: "";
+          display: block;
+          position: absolute;
+          top: 1em;
+          left: -17px;
+          transform: translateY(-50%);
+          width: 9px;
+          height: 9px;
+          background-color: currentColor;
+        }
+      }
+    }
+
+    ol {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      padding-left: 1.15rem;
+
+      li {
+        p {
+          margin-bottom: 0;
+        }
+      }
+    }
+
+    a {
+      &:not(.button) {
+        font-weight: 600;
+        color: var(--text-text-primary);
+        background-color: transparent;
+        text-decoration: underline;
+        text-decoration-style: dotted;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 4px;
+
+        &:hover {
+          text-decoration-color: var(--stroke-stroke-brand);
+        }
+      }
+
+      &.link {
+        &::after {
+          content: "";
+          height: 1.5rem;
+          width: 1.5rem;
+          background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9Im5vbmUiIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZhNjYyMyIgZD0iTTAgMGgyNHYyNEgweiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xNSAxMVY5aDJ2MmgydjJoLTJ2MmgtMnYtMkg1di0yem0tMiA0aDJ2MmgtMnptMi04djJoLTJWN3ptLTIgMTB2MmgtMnYtMnptMC0xMnYyaC0yVjV6Ii8+PC9zdmc+");
+        }
+      }
+
+      &.button {
+        color: var(--text-text-primary-invert);
+
+        &::after {
+          content: "";
+          height: 1.5rem;
+          width: 1.5rem;
+          background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9Im5vbmUiIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZhNjYyMyIgZD0iTTAgMGgyNHYyNEgweiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xNSAxMVY5aDJ2MmgydjJoLTJ2MmgtMnYtMkg1di0yem0tMiA0aDJ2MmgtMnptMi04djJoLTJWN3ptLTIgMTB2MmgtMnYtMnptMC0xMnYyaC0yVjV6Ii8+PC9zdmc+");
+        }
+      }
+    }
+
+    u {
+      text-decoration: underline;
+      text-decoration-style: dotted;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+  }
+}

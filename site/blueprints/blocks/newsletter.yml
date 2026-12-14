@@ -1,0 +1,26 @@
+blueprint: block
+fields:
+  title:
+    required: true
+    type: textarea
+    buttons:
+      - bold
+      - italic
+    size: tiny
+  body:
+    required: true
+    type: textarea
+    buttons:
+      - bold
+      - italic
+  disclaimer:
+    required: true
+    buttons:
+      - bold
+      - italic
+      - link
+    type: textarea
+icon: block-newsletter
+name: Newsletter
+# preview: fields
+wysiwyg: true

@@ -1,0 +1,81 @@
+Title: Forschung
+
+----
+
+Blocks: [{"content":{"backgroundcolor":"#f5f1ec","linklabel":"Zurück zur Startseite","link":"page://idwqidrpemeiup6x","headline":"In the loop","description":"Auf dieser Seite findet ihr Einblicke in unsere aktuellen Überlegungen aus wissenschaftlichen unserer Arbeit – begleitet uns auf den Weg zu neuen Ufern und Gedanken im Prozess: unfertig, ambitioniert, feedbackwürdig, bereit für Diskussion.","pixels":[]},"id":"de1596d6-3da0-4c03-87b2-56b8359526d8","isHidden":false,"type":"stages.stage-default"},{"content":{"featuredresearch":["page://4asl6hkdcmxwymkw","page://t8tvphl7us9pxy8j","page://u5tlepm8xdazruyy","page://jralvegyteybbvec"],"pixels":[],"backgroundcolor":"","test":""},"id":"edbba12f-36f8-4947-bc77-c10a55f8ef4b","isHidden":false,"type":"research.insight-highlight"},{"content":{"featuredresearch":["page://4asl6hkdcmxwymkw","page://t8tvphl7us9pxy8j"],"pixels":[],"backgroundcolor":"","test":""},"id":"8eb67b49-717e-4f48-a02d-1c959b9a252a","isHidden":false,"type":"research.insight-highlight"},{"content":{"sectionlabel":"Was wir tun","headline":"Publikationen","description":"KI ist längst Teil des Alltags der Schüler*innen. LooopLab unterstützt deine Schüler*innen dabei, einen selbstbestimmten Umgang mit KI zu entwickeln.","featuredresearch":["page://r5pm7agiwtlzpx1u","page://eywqg8wbapnvnufb","page://ds5hsp96bhvhlevt"],"pixels":[]},"id":"d143c220-7148-4ff9-a854-950415651b0e","isHidden":false,"type":"research.publication-highlight"},{"content":{"backgroundcolor":"#ffffff","image":["file://iusuj4vi52f3anbi"],"imageposition":"left","sectionlabel":"Was wir run","headline":"Über das Projekt","description":"Das Forschungsprojekt MyAppMyData entwickelt und erprobt neue Vermittlungskonzepte für Jugendliche, mit denen Digitalkompetenzen gestärkt werden. Die lebensweltnahe Beschäftigung im Sinne der eigenständigen Konzeption, spielerischen Entwicklung (Prototyping) und Gestaltung von Interfaces unterstützt die digitale Kompetenzentwicklung. Die didaktische und methodische Forschung wird multiperspektivisch unter Einbezug von Lehrer*innen und Schüler*innen anwendungsnah durchgeführt, um die nachhaltige Verankerung in die bestehenden Rahmenlehrpläne sicherzustellen.","togglebutton":"false","buttonlabel":"","buttonlink":""},"id":"e0567689-e259-42cc-8d7e-eee2a108ed95","isHidden":false,"type":"content-image"}]
+
+----
+
+Headertype: false
+
+----
+
+Headercolor: #f5f1ec
+
+----
+
+Footercolor: #ffffff
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: zuyqffzj8evvfrge

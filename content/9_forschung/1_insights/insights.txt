@@ -1,0 +1,97 @@
+Title: Insights
+
+----
+
+Backgroundcolor: #073b35
+
+----
+
+Linklabel: Zurück zur Übersicht
+
+----
+
+Link: page://zuyqffzj8evvfrge
+
+----
+
+Headline: In the loop
+
+----
+
+Description: Auf dieser Seite findet ihr Einblicke in unsere aktuellen Überlegungen aus wissenschaftlichen unserer Arbeit – begleitet uns auf den Weg zu neuen Ufern und Gedanken im Prozess: unfertig, ambitioniert, feedbackwürdig, bereit für Diskussion.
+
+----
+
+Headertype: false
+
+----
+
+Headercolor: #f5f1ec
+
+----
+
+Footercolor: #073b35
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: nlncyv7ep1hlpm3y

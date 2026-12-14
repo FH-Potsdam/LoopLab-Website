@@ -1,0 +1,33 @@
+<?php
+
+return array(
+	'medienbaecker.alter.title'                    => 'Alt-Texte',
+	'medienbaecker.alter.noImages'                 => 'Keine Bilder gefunden',
+	'medienbaecker.alter.noAltText'                => 'Kein Alt-Text',
+	'medienbaecker.alter.decorative'               => 'Benötigt keinen Alt-Text',
+	'medienbaecker.alter.error'                    => 'Fehler beim Speichern',
+	'medienbaecker.alter.image'                    => 'Bild',
+	'medienbaecker.alter.images'                   => 'Bilder',
+	'medienbaecker.alter.notAuthenticated'         => 'Nicht authentifiziert',
+	'medienbaecker.alter.noPermission'             => 'Du darfst diese Datei nicht bearbeiten',
+	'medienbaecker.alter.invalidField'             => 'Ungültiges Feld',
+	'medienbaecker.alter.imageNotFound'            => 'Bild nicht gefunden',
+	'medienbaecker.alter.success'                  => 'Änderungen erfolgreich gespeichert',
+	'medienbaecker.alter.generate.label'           => 'Generieren',
+	'medienbaecker.alter.generate.translate'       => 'Übersetzen',
+	'medienbaecker.alter.generate.success.all'     => '{{ count }} Alt-Texte generiert',
+	'medienbaecker.alter.generate.success.one'     => 'Alt-Text generiert',
+	'medienbaecker.alter.generate.success.translated.one' => 'Alt-Text übersetzt',
+	'medienbaecker.alter.generate.none'            => 'Keine Alt-Texte generiert',
+	'medienbaecker.alter.generate.failed'          => 'Alt-Text konnte nicht generiert werden',
+	'medienbaecker.alter.generate.disabled'        => 'KI-Generierung im Panel ist deaktiviert',
+	'medienbaecker.alter.api.key.missing'          => 'Claude API-Schlüssel fehlt',
+	'medienbaecker.alter.filter.all'               => 'Alle Bilder',
+	'medienbaecker.alter.filter.saved'             => 'Gespeichert',
+	'medienbaecker.alter.filter.unsaved'           => 'Ungespeichert',
+	'medienbaecker.alter.filter.missing'           => 'Kein Alt-Text',
+	'medienbaecker.alter.parentDraft'              => 'Elternseite: Entwurf',
+	'medienbaecker.alter.generate.scope.current'   => 'Aktuelle Sprache',
+	'medienbaecker.alter.generate.scope.all'       => 'Alle Sprachen',
+	'medienbaecker.alter.generate.stop'            => 'Stoppen'
+);

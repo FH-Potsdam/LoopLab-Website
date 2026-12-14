@@ -1,0 +1,9 @@
+Alt: 
+
+----
+
+Uuid: fkkz7y2vzazwsr4y
+
+----
+
+Template: image

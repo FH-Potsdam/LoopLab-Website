@@ -1,0 +1,13 @@
+Alt: 
+
+----
+
+Copyright: 
+
+----
+
+Uuid: jytuzaomdoto8uld
+
+----
+
+Template: image

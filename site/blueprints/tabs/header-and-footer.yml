@@ -1,0 +1,45 @@
+blueprint: tab
+label: Header & Footer
+fields:
+  headlineHeader:
+    label: Headline
+    type: headline
+  headerType:
+    default: Default
+    label: Floating header
+    text:
+      - 'off'
+      - 'active'
+    type: toggle
+  headerColor:
+    default: '#D3EEFB'
+    label: Header color
+    mode: options
+    options:
+      '#073B35': 'Green'
+      '#D3EEFB': 'Blue'
+      '#F5F1EC': 'Beige'
+      '#FFFFFF': 'White'
+    required: true
+    type: color
+    when:
+      headerType: off
+  headlineFooter:
+    label: Footer
+    type: headline
+  info:
+    label: Info
+    text: |
+      Dies sind Seiten-Bezogene Footer Einstellungen. <b>Der Inhalt des Footers kann NUR <a href="{{ kirby.site.url }}/panel/site?tab=footer">Global eingestellt werden</a></b>
+    type: info
+  footerColor:
+    default: '#D3EEFB'
+    help: 'Die Farbe des Footers kann von der des Headers abweichen.'
+    label: Color of last content block
+    mode: options
+    options:
+      '#073B35': 'Green'
+      '#F5F1EC': 'Beige'
+      '#FFFFFF': 'White'
+    required: true
+    type: color

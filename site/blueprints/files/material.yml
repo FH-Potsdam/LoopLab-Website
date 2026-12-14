@@ -1,0 +1,6 @@
+blueprint: file
+fields:
+  name:
+    required: true
+    type: text
+title: Material

@@ -1,0 +1,24 @@
+blueprint: block
+name: Publication and Insight Teaser
+icon: modules-slider
+fields:
+  backgroundColor: fields/backgroundColor
+  featuredResearch:
+    label: Featured Research
+    layout: cardlets
+    # query: site.index.template("insight")
+    query: site.index.filterBy('intendedTemplate', 'in', ['publication', 'insight'])
+    type: pages
+    max: 3
+  info:
+    type: info
+    text: |
+      To add publications/insights, you need to do the following:
+
+      <ol>
+        <li>Create a “Publications-Overview” or “Insights-Overview” page with the template “Publications” or “Insights” respectively. These should already exist and <a href="{{ kirby.site.url }}/panel/site">live here</a> next to the Home Page and other pages.</li>
+        <li>Add a Publication-Details-Page or an Insight-Detail-Page in their respective overview pages</li>
+        <li><b>both</b> the overview page and the details page must have the visibility set to <i>Unlisted</i> or <i>Public</i></li>
+        <li>Select them in the input above</li>
+      </ol>
+  pixels: fields/pixels

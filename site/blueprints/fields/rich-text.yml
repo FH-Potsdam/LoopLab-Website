@@ -1,0 +1,66 @@
+type: group
+fields:
+  content:
+    type: blocks
+    fieldsets:
+      - type: text
+        name: Text
+        icon: text
+        wysiwyg: true
+        preview: fields
+        fields:
+          text:
+            label: Text area
+            type: writer
+            autofocus: true
+            marks:
+              - bold
+              - italic
+              - underline
+              - link
+            nodes:
+              - heading
+              - bulletList
+              - orderedList
+              - paragraph
+              - quote
+              - fancylink
+              - fancybutton
+            toolbar:
+              inline: false
+            headings:
+              - 2
+              - 3
+      - image
+  toggleLink:
+    label: Show link
+    text:
+      - 'no'
+      - 'yes'
+    type: toggle
+  linkLabel:
+    label: Link label
+    type: text
+    when:
+      toggleLink: true
+  link:
+    label: Page link
+    type: link
+    when:
+      toggleLink: true
+  toggleButton:
+    label: Show button
+    text:
+      - 'no'
+      - 'yes'
+    type: toggle
+  buttonLabel:
+    label: Button label
+    type: text
+    when:
+      toggleButton: true
+  buttonLink:
+    label: Page link
+    type: link
+    when:
+      toggleButton: true

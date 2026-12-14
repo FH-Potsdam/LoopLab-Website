@@ -1,0 +1,30 @@
+blueprint: block
+fields:
+  items:
+    fields:
+      title:
+        required: true
+        type: text
+      phase:
+        required: true
+        type: text
+      lessonlength:
+        help: in Minuten, z.B. 1 × 45
+        required: true
+        type: text
+      description:
+        buttons: false
+        required: true
+        type: textarea
+      material:
+        help: Der Dateiname ist nicht der angezeigte Name. Klicke dafür auf eine hochgeladene Datei und gebe dieser einen Namen. Der wird dann angezeigt
+        multiple: true
+        type: files
+        uploads: material
+      images:
+        multiple: true
+        type: files
+        uploads: image
+    type: structure
+icon: accordion
+name: Accordion

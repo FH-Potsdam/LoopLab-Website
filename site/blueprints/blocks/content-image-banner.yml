@@ -1,0 +1,14 @@
+blueprint: block
+icon: image-banner
+name: Image Banner
+tabs:
+  content:
+    fields:
+      backgroundColor: fields/backgroundColor
+      image:
+        label: Image
+        max: 3
+        min: 1
+        multiple: true
+        type: files
+        uploads: image

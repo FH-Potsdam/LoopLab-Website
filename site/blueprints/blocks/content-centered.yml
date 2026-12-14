@@ -1,0 +1,56 @@
+blueprint: block
+icon: card-centered
+name: Content Centered
+label: '{{headline}}'
+tabs:
+  content:
+    fields:
+      backgroundColor: fields/backgroundColor
+      sectionLabel:
+        label: Section label
+        type: text
+      headline:
+        label: Headline
+        type: textarea
+        buttons:
+          - bold
+          - italic
+      description:
+        label: Description
+        type: textarea
+        buttons:
+          - bold
+          - italic
+      toggleLink:
+        label: Show link
+        text:
+          - 'no'
+          - 'yes'
+        type: toggle
+      linkLabel:
+        label: Link label
+        type: text
+        when:
+          toggleLink: true
+      link:
+        label: Page link
+        type: link
+        when:
+          toggleLink: true
+      toggleButton:
+        label: Show button
+        text:
+          - 'no'
+          - 'yes'
+        type: toggle
+      buttonLabel:
+        label: Button label
+        type: text
+        when:
+          toggleButton: true
+      buttonLink:
+        label: Page link
+        type: link
+        when:
+          toggleButton: true
+      pixels: fields/pixels

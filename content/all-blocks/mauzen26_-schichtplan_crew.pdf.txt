@@ -1,0 +1,9 @@
+Name: Schichtplan
+
+----
+
+Uuid: 4qe6n7wofic8wili
+
+----
+
+Template: material

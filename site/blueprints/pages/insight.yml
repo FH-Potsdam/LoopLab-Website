@@ -1,0 +1,42 @@
+blueprint: page
+tabs:
+  content:
+    columns:
+      main:
+        sections:
+          fields:
+            fields:
+              title:
+                label: Headline
+                required: true
+                type: text
+              description:
+                buttons: false
+                label: Beschreibung
+                required: true
+                type: textarea
+              content: fields/rich-text
+            type: fields
+        width: 2/3
+      sidebar:
+        sections:
+          metafields:
+            type: fields
+            fields:
+              date:
+                required: true
+                type: date
+              readingDuration:
+                help: Only the number value
+                label: Reading Duration in Minutes
+                required: true
+                type: number
+              heroImage:
+                multiple: false
+                type: files
+                uploads: image
+              subtitle:
+                type: text
+        width: 1/3
+  seo: seo/page
+title: Insight

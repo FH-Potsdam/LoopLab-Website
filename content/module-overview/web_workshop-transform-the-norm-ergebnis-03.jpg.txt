@@ -1,0 +1,13 @@
+Alt: 
+
+----
+
+Copyright: 
+
+----
+
+Uuid: ix1tt50dc0cd5tmk
+
+----
+
+Template: image

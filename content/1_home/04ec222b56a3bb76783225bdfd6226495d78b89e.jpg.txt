@@ -1,0 +1,13 @@
+Alt: irgend ein saal
+
+----
+
+Copyright: Hans Dampf, 2026
+
+----
+
+Uuid: nmeuj6npxusrffpx
+
+----
+
+Template: image

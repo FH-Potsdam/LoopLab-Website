@@ -1,0 +1,124 @@
+.member {
+  width: 100%;
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-text-primary-invert);
+    background: var(--surface-surface-primary-brand);
+    padding: var(--spacing-spacing-xs) var(--spacing-spacing-s);
+
+    div {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-spacing-2xs);
+
+      h3 {
+        font-size: var(--global--link-large---bold);
+        font-weight: 700;
+      }
+    }
+
+    .icon-button.primary.mode-light {
+      background-color: var(--surface-surface-tertiary-3);
+    }
+  }
+
+  details.team-member {
+    &[open] > summary {
+      display: none;
+    }
+
+    > summary {
+      list-style: none;
+      cursor: pointer;
+      background: var(--surface-surface-primary);
+      display: flex;
+      height: 36px;
+      align-items: center;
+      padding: 0 var(--spacing-spacing-s);
+      justify-content: end;
+
+      &::-webkit-details-marker {
+        display: none;
+      }
+
+      svg {
+        rotate: 90deg;
+        margin-left: auto;
+        padding: 6px;
+        height: 36px;
+        width: 36px;
+      }
+    }
+
+    > div.content {
+      display: flex;
+      background: var(--surface-surface-primary);
+
+      @media (max-width: 768px) {
+        flex-direction: column;
+      }
+
+      img,
+      figure,
+      picture {
+        height: auto;
+        max-height: 100%;
+        flex-basis: 33%;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+        width: 100%;
+      }
+
+      div.intro-container {
+        flex-basis: 66%;
+        padding: var(--spacing-spacing-s);
+      }
+
+      div.intro-container,
+      div.intro-content {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        justify-content: center;
+      }
+
+      div.intro-content {
+        p {
+          font-size: var(--p3);
+          font-family: var(--font-family-secondary);
+          line-height: 1.4;
+          white-space: pre-line;
+        }
+      }
+
+      div.intro-container {
+        padding-bottom: 0;
+
+        button {
+          --spill: calc(var(--spacing-spacing-s) * -1);
+          margin: auto var(--spill) 0 var(--spill);
+          border: none;
+          border-radius: none;
+          height: 36px;
+          background: var(--surface-surface-primary);
+          cursor: pointer;
+          display: flex;
+          align-items: center;
+          padding: 0 var(--spacing-spacing-s);
+          justify-content: end;
+
+          svg {
+            rotate: -90deg;
+            margin-left: auto;
+            padding: 6px;
+            height: 36px;
+            width: 36px;
+          }
+        }
+      }
+    }
+  }
+}

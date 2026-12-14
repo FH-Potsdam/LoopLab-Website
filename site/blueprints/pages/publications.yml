@@ -1,0 +1,18 @@
+blueprint: page
+options:
+  extends: permissions/default
+  delete: true
+  preview: true
+  duplicate: false
+  changeStatus: true
+  changeSlug: true
+  move: false
+tabs:
+  content:
+    sections:
+      stage: sections/stage-default
+      publications:
+        template: publication
+        type: pages
+  seo: seo/page
+title: Publication Detail Page

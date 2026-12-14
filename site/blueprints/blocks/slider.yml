@@ -1,0 +1,23 @@
+blueprint: block
+fields:
+  cards:
+    fields:
+      image:
+        multiple: false
+        required: true
+        type: files
+        uploads: image
+      title:
+        required: true
+        type: text
+      location:
+        required: true
+        type: text
+      link:
+        required: true
+        type: link
+    required: true
+    type: structure
+  pixels: fields/pixels
+icon: block-slider
+name: Slider

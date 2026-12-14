@@ -1,0 +1,12 @@
+blueprint: field
+
+default: '#073B35'
+label: Block Background Color
+mode: options
+options:
+  '#073B35': 'Green'
+  '#D3EEFB': 'Blue'
+  '#F5F1EC': 'Beige'
+  '#FFFFFF': 'White'
+required: true
+type: color

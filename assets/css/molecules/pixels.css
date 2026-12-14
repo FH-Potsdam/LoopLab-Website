@@ -1,0 +1,59 @@
+canvas[data-noise-grid] {
+  --height: 128px;
+  --width: 48px;
+  position: absolute;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  z-index: -1;
+
+  @media (min-width: 769px) {
+    &.top {
+      top: 0;
+    }
+    &.bottom {
+      bottom: 0;
+    }
+    &.left {
+      left: 0;
+    }
+    &.right {
+      right: 0;
+      scale: -1 1;
+    }
+  }
+
+  @media (max-width: 768px) {
+    &.mobile-left {
+      rotate: 90deg;
+      transform-origin: bottom left;
+      left: 0;
+    }
+    &.mobile-right {
+      rotate: -90deg;
+      transform-origin: bottom right;
+      right: 0;
+    }
+
+    &.mobile-top {
+      top: calc(var(--height) * -1);
+
+      &.mobile-right {
+        top: calc(var(--height) * -1 + var(--width));
+        scale: -1 1;
+      }
+    }
+
+    &.mobile-bottom {
+      bottom: var(--width);
+
+      &.mobile-left {
+        bottom: 0;
+        scale: -1 1;
+      }
+    }
+
+    &:not(.show-mobile-true) {
+      display: none;
+    }
+  }
+}

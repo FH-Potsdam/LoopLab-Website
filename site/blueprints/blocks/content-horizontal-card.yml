@@ -1,0 +1,40 @@
+blueprint: block
+icon: horizontal-card
+name: Horizontal Card
+label: '{{headline}}'
+tabs:
+  content:
+    fields:
+      backgroundColor: fields/backgroundColor
+      sectionLabel:
+        label: Section label
+        type: text
+      headline:
+        label: Headline
+        type: textarea
+        buttons:
+          - bold
+          - italic
+      description:
+        label: Description
+        type: textarea
+        buttons:
+          - bold
+          - italic
+      toggleLink:
+        label: Show link
+        text:
+          - 'no'
+          - 'yes'
+        type: toggle
+      linkLabel:
+        label: Link label
+        type: text
+        when:
+          toggleLink: true
+      link:
+        label: Page link
+        type: link
+        when:
+          toggleLink: true
+      pixels: fields/pixels

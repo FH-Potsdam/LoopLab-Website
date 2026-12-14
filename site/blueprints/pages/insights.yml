@@ -1,0 +1,19 @@
+blueprint: page
+options:
+  extends: permissions/default
+  delete: true
+  preview: true
+  duplicate: false
+  changeStatus: true
+  changeSlug: true
+  move: false
+tabs:
+  content:
+    sections:
+      stage: sections/stage-default
+      insights:
+        template: insight
+        type: pages
+  headerAndFooter: tabs/header-and-footer
+  seo: seo/page
+title: Insights Detail Page

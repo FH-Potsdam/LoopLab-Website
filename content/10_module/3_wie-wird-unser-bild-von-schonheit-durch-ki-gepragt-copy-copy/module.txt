@@ -1,0 +1,96 @@
+Title: Wie Deep Fakes unsere Erinnerungen beeinflussen? Copy
+
+----
+
+Headline: Wie Deep Fakes unsere Erinnerungen beeinflussen?
+
+----
+
+Description: KI-gestützte Bildsysteme sind längst aktive Mitgestaltende kultureller Normen – insbesondere dort, wo Schönheit, Sichtbarkeit und Identität verhandelt werden. In diesem Workshop tauchen wir in dieses Feld ein und entwerfen, explorieren und transformieren Beauty-Face-Filter.
+
+----
+
+Tag: Modifying Memories
+
+----
+
+Duration: 6 × 45 Min
+
+----
+
+Titleimage: -
+
+----
+
+Blocks: 
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: 06zkfyl0adsvhnua
+
+----
+
+Images:
+
+- 
+-

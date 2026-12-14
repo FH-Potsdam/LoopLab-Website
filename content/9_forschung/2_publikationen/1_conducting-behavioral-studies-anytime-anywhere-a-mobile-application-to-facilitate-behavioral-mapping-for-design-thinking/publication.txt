@@ -1,0 +1,84 @@
+Title: Conducting Behavioral Studies Anytime, Anywhere: A Mobile Application to Facilitate Behavioral Mapping for Design Thinking
+
+----
+
+People:
+
+- Prof. Sebastian Meier
+- Michael Müller
+- Bruno Bernhardt
+- Prof. Sebastian Meierss
+- Flora Florentin
+- Diane Dauerschlag
+
+----
+
+Date: 2026-07-24
+
+----
+
+Url: https://www.tandfonline.com/doi/full/10.1080/13511610.2022.2101987
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: ds5hsp96bhvhlevt

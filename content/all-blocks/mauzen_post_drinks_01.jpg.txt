@@ -1,0 +1,9 @@
+Alt: 
+
+----
+
+Uuid: j67u7evlnbvwq8hf
+
+----
+
+Template: image

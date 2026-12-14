@@ -1,0 +1,7 @@
+blueprint: block
+icon: rich-text
+name: Rich Text
+tabs:
+  content:
+    fields:
+      group: fields/rich-text

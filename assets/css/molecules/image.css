@@ -1,0 +1,24 @@
+figure {
+  position: relative;
+  img {
+  }
+  figcaption.copyright {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: var(--color-opacity-white-80, rgba(255, 255, 255, 0.75));
+    padding: 0 4px;
+
+    &:before {
+      content: "©";
+    }
+  }
+
+  figcaption:not(.copyright) {
+    margin-top: 1rem;
+    padding-left: 0.5rem;
+    color: var(--text-text-tertiary);
+    font-size: var(--p3);
+    font-family: var(--font-family-secondary);
+  }
+}

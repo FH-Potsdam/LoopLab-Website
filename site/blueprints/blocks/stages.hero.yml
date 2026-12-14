@@ -1,0 +1,58 @@
+blueprint: block
+icon: block-hero
+name: Hero
+label: '{{headline}}'
+tabs:
+  content:
+    fields:
+      headline:
+        label: Headline
+        type: textarea
+        buttons:
+          - bold
+          - italic
+      showProjectByFHP:
+        label: by FHP
+        text:
+          - 'no'
+          - 'yes'
+        type: toggle
+        after: Ergänzt die Zeile »Ein Projekt der Fachhochschule Potsdam«
+      description:
+        label: Description
+        type: textarea
+        buttons:
+          - bold
+          - italic
+      toggleButton:
+        label: Show button
+        text:
+          - 'no'
+          - 'yes'
+        type: toggle
+      buttonLabel:
+        label: Button label
+        type: text
+        when:
+          toggleButton: true
+      buttonLink:
+        label: Page link
+        type: link
+        when:
+          toggleButton: true
+      images:
+        label: Images
+        type: files
+        validate:
+          evenFiles: true
+        min: 2
+        max: 6
+        multiple: true
+      speed:
+        label: Marquee Geschwindigkeit
+        type: range
+        step: 1
+        min: 0
+        max: 10
+      pixels: fields/pixels
+wysiwyg: true

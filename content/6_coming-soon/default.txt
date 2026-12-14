@@ -1,0 +1,81 @@
+Title: Coming soon
+
+----
+
+Blocks: [{"content":{"backgroundcolor":"#073b35","sectionlabel":"Bald verfügbar","headline":"Diese Website befindet sich aktuell noch in der Entwicklung.","description":"In den nächsten Wochen werden hier weitere Inhalte freigeschaltet.","togglelink":"false","linklabel":"","link":"","togglebutton":"false","buttonlabel":"","buttonlink":"","pixels":[]},"id":"d033926b-381e-4422-8719-a8186c0b32bc","isHidden":false,"type":"content-centered"},{"content":{"sectionlabel":"dfg","headline":"dfg","description":"dfg","featuredresearch":["page://r5pm7agiwtlzpx1u","page://eywqg8wbapnvnufb"],"pixels":[]},"id":"69417dbe-5ce9-4bdf-8d06-584997585f74","isHidden":false,"type":"research.publication-highlight"}]
+
+----
+
+Headertype: false
+
+----
+
+Headercolor: #073b35
+
+----
+
+Footercolor: #073b35
+
+----
+
+Metatitle: 
+
+----
+
+Metatemplate: 
+
+----
+
+Usetitletemplate: true
+
+----
+
+Metadescription: 
+
+----
+
+Ogtemplate: 
+
+----
+
+Useogtemplate: true
+
+----
+
+Ogdescription: 
+
+----
+
+Ogimage: 
+
+----
+
+Cropogimage: 
+
+----
+
+Robotsindex: default
+
+----
+
+Robotsfollow: default
+
+----
+
+Robotsarchive: default
+
+----
+
+Robotsimageindex: default
+
+----
+
+Robotssnippet: default
+
+----
+
+Metainherit: 
+
+----
+
+Uuid: diz64i9zpwhkrndx

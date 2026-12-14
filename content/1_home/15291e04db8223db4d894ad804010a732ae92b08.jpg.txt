@@ -1,0 +1,9 @@
+Alt: 
+
+----
+
+Uuid: 1fafycowopm08ezm
+
+----
+
+Template: image

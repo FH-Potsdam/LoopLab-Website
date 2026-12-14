@@ -1,0 +1,37 @@
+blueprint: block
+icon: bolt
+name: Image Slider
+label: '{{headline}}'
+tabs:
+  content:
+    fields:
+      backgroundColor: fields/backgroundColor
+      sectionLabel:
+        label: Section label
+        type: text
+      headline:
+        label: Headline
+        type: textarea
+        required: true
+        buttons:
+          - bold
+          - italic
+      description:
+        label: Description
+        type: textarea
+        buttons:
+          - bold
+          - italic
+      images:
+        type: structure
+        required: true
+        min: 1
+        fields:
+          image:
+            type: files
+            multiple: false
+            uploads: image
+            required: true
+          caption:
+            type: text
+      pixels: fields/pixels
